@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 25 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">AI on the project: allowed, not required</a></li><li><a href="#slide-3">Eighteen days to the poster session</a></li><li><a href="#slide-4">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-5">Conference rules: AI allowed, authors responsible</a></li><li><a href="#slide-6">There is no accepted recipe for working with AI</a></li><li><a href="#slide-7">What is an agent, and how does it fail?</a></li><li><a href="#slide-8">An agent is a language model in a loop with tools</a></li><li><a href="#slide-9">Examples of AI failures in research</a></li><li><a href="#slide-10">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-11">Two things to watch for: sycophancy and AI slop</a></li><li><a href="#slide-12">Which parts of a study can you hand over?</a></li><li><a href="#slide-13">Before any code: what AI can do, what stays with you</a></li><li><a href="#slide-14">Tips for the question: ask the model to criticize your idea</a></li><li><a href="#slide-15">Tips for the literature: open every reference yourself</a></li><li><a href="#slide-16">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-17">How I check my references: an agent does it</a></li><li><a href="#slide-18">How should you spend the eighteen days?</a></li><li><a href="#slide-19">For Sunday: one paragraph. For Tuesday: a few papers</a></li><li><a href="#slide-20">Tools: the free options are enough</a></li><li><a href="#slide-21">Your GitHub repository is part of the project</a></li><li><a href="#slide-22">Be skeptical, and trust your own judgment</a></li><li><a href="#slide-23">Course survey, in place of today's minute paper</a></li><li><a href="#slide-24">Now, with your team</a></li><li><a href="#slide-25">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 25 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">AI on the project: allowed, not required</a></li><li><a href="#slide-3">Eighteen days to the poster session</a></li><li><a href="#slide-4">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-5">Conference rules: AI allowed, authors responsible</a></li><li><a href="#slide-6">There is no accepted recipe for working with AI</a></li><li><a href="#slide-7">What is an agent, and how does it fail?</a></li><li><a href="#slide-8">An agent is a language model in a loop with tools</a></li><li><a href="#slide-9">Examples of AI failures in research</a></li><li><a href="#slide-10">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-11">Two things to watch for: sycophancy and AI slop</a></li><li><a href="#slide-12">Which parts of a study can you hand over?</a></li><li><a href="#slide-13">Before any code: what stays with you, what AI can do</a></li><li><a href="#slide-14">Tips for the question: ask the model to criticize your idea</a></li><li><a href="#slide-15">Tips for the literature: open every reference yourself</a></li><li><a href="#slide-16">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-17">How I check my references: an agent does it</a></li><li><a href="#slide-18">How should you spend the eighteen days?</a></li><li><a href="#slide-19">For Sunday: one paragraph. For Tuesday: a few papers</a></li><li><a href="#slide-20">Tools: the free options are enough</a></li><li><a href="#slide-21">Your GitHub repository is part of the project</a></li><li><a href="#slide-22">Be skeptical, and trust your own judgment</a></li><li><a href="#slide-23">Course survey, in place of today's minute paper</a></li><li><a href="#slide-24">Now, with your team</a></li><li><a href="#slide-25">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
   <img src="../images/brown-crest-color.png" alt="Brown University crest">
   <div class="vrule"></div>
   <div>
@@ -106,7 +106,7 @@
 <p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="25" aria-labelledby="heading-10"><p class="page">Slide 10</p>
 <h2 id="heading-10">AI sometimes helps, sometimes hurts</h2>
 <ul>
-<li><strong>Hurts learning:</strong> engineers who learned a new library with an AI assistant scored <mark>50% on a quiz afterwards, vs 67% without</mark></li>
+<li><strong>Hurts learning:</strong> on a quiz, engineers who had learned a new library with AI scored <mark>50%, vs 67% without AI</mark></li>
 <li><strong>Can slow you down:</strong> experienced developers were 19% slower with AI, and believed they were faster</li>
 <li><strong>Helps</strong> when you ask the AI to explain its code</li>
 <li><strong>Hurts</strong> when you let the AI write all the code and do not try to understand it</li>
@@ -125,30 +125,30 @@
 <p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="25" aria-labelledby="heading-12"><p class="page">Slide 12</p>
 <h2 id="heading-12">Which parts of a study can you hand over?</h2>
 <p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="25" aria-labelledby="heading-13"><p class="page">Slide 13</p>
-<h2 id="heading-13">Before any code: what AI can do, what stays with you</h2>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Before any code: what AI can do, what stays with you — table"><table><caption>Before any code: what AI can do, what stays with you — table</caption>
+<h2 id="heading-13">Before any code: what stays with you, what AI can do</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Before any code: what stays with you, what AI can do — table"><table><caption>Before any code: what stays with you, what AI can do — table</caption>
 <thead>
 <tr>
 <th scope="col">Stage</th>
-<th scope="col">AI can</th>
 <th scope="col">You</th>
+<th scope="col">AI can</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Question</strong></td>
-<td>criticize your idea</td>
 <td>choose the question</td>
+<td>criticize your idea</td>
 </tr>
 <tr>
 <td><strong>Literature</strong></td>
-<td>find and summarize papers</td>
 <td>open and read the papers you cite</td>
+<td>find and summarize papers</td>
 </tr>
 <tr>
 <td><strong>Plan</strong></td>
-<td>turn the question into steps</td>
 <td>decide what you compare, and with what control</td>
+<td>turn the question into steps</td>
 </tr>
 </tbody>
 </table></div>
@@ -158,7 +158,7 @@
 <li>Start from your own idea. Then ask the model for the strongest objection a reviewer would make</li>
 <li>Ask for the closest published paper. Open it and read it yourself</li>
 <li>Ask which result would make the project uninteresting</li>
-<li>Ideas generated by language models looked more novel than researchers' ideas, and <mark>turned out worse once researchers carried them out</mark></li>
+<li>Ideas generated by language models looked more novel than researchers' ideas, and <mark>turned out worse</mark> once researchers carried them out</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2506.20803" rel="noopener">Si et al. <b>ICLR 2026</b></a></div>
 <p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="25" aria-labelledby="heading-15"><p class="page">Slide 15</p>
@@ -175,7 +175,7 @@
 <h2 id="heading-16">A fabricated reference is a desk rejection, here too</h2>
 <ul>
 <li><strong>What counts.</strong> A cited work that does not exist, or whose author list matches no real paper</li>
-<li><strong>At the conferences.</strong> ICLR 2026 desk-rejected every paper with a confirmed fabricated reference. ACL 2026 did the same to more than 100 papers it had already accepted. ICML's rules list it too</li>
+<li><strong>At the conferences.</strong> ICLR 2026 desk-rejected every paper with a confirmed fabricated reference. ACL&nbsp;2026 did the same to more than 100 papers it had already accepted. ICML's rules list it too</li>
 <li><strong>In this course, the same rule.</strong> <mark>One fabricated reference in the report or on the poster: a zero for it</mark></li>
 <li><strong>You are responsible</strong> for every reference, whichever tool produced it</li>
 </ul>
@@ -184,7 +184,7 @@
 <h2 id="heading-17">How I check my references: an agent does it</h2>
 <ol>
 <li>I do not check references by hand. I ask an AI agent to check every one</li>
-<li>The agent looks up each reference by its DOI or arXiv number in the official databases: <strong>Semantic Scholar</strong>, <strong>OpenAlex</strong>, <strong>arXiv</strong>, <strong>Europe PMC</strong>, <strong>Crossref</strong></li>
+<li>The agent looks up each reference by its DOI or arXiv number in the official databases: <strong>Semantic&nbsp;Scholar</strong>, <strong>OpenAlex</strong>, <strong>arXiv</strong>, <strong>Europe&nbsp;PMC</strong>, <strong>Crossref</strong></li>
 <li>It compares the title, authors, year and journal with my entry, and reports every mismatch</li>
 <li>A reference it cannot find in a database is removed</li>
 <li>New references go into <strong>Zotero</strong> from the database record, never typed by hand</li>
