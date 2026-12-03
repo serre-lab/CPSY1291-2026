@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 40 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">Eighteen days to the poster session</a></li><li><a href="#slide-3">AI is allowed on the project, with three conditions</a></li><li><a href="#slide-4">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-5">What the conferences allow, and what they do not</a></li><li><a href="#slide-6">What is an agent, and how does it fail?</a></li><li><a href="#slide-7">An agent is a language model in a loop with tools</a></li><li><a href="#slide-8">Examples of AI failures in research</a></li><li><a href="#slide-9">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-10">Which parts of a study can you hand over?</a></li><li><a href="#slide-11">Before any code: an agent drafts, a person checks</a></li><li><a href="#slide-12">Question: ask the model to criticize your idea</a></li><li><a href="#slide-13">Literature: open every reference yourself</a></li><li><a href="#slide-14">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-15">Checking a reference list takes minutes</a></li><li><a href="#slide-16">Plan: fix the comparison before you see a result</a></li><li><a href="#slide-17">From code to report: every number traces to a script</a></li><li><a href="#slide-18">How do you get code you can audit from an agent?</a></li><li><a href="#slide-19">One loop, repeated for every small step</a></li><li><a href="#slide-20">A unit test checks one function on a known answer</a></li><li><a href="#slide-21">Tests with known answers come before the code</a></li><li><a href="#slide-22">The agent's standing instructions live in a file</a></li><li><a href="#slide-23">Version control: return to any state that worked</a></li><li><a href="#slide-24">A second session reviews what the first one wrote</a></li><li><a href="#slide-25">Before a long run: a smoke test</a></li><li><a href="#slide-26">Keep the agent inside the project folder</a></li><li><a href="#slide-27">Demo: one function, one bug, one claim too strong</a></li><li><a href="#slide-28">A test with a known answer catches the bug</a></li><li><a href="#slide-29">The reviewer catches what the tests cannot</a></li><li><a href="#slide-30">What each check caught</a></li><li><a href="#slide-31">How should you spend the eighteen days?</a></li><li><a href="#slide-32">Five dates before the poster</a></li><li><a href="#slide-33">A working session has a start, one task and an end</a></li><li><a href="#slide-34">Settle these before Sunday</a></li><li><a href="#slide-35">Tools: the free options are enough</a></li><li><a href="#slide-36">What we require</a></li><li><a href="#slide-37">Summary</a></li><li><a href="#slide-38">Course survey, in place of today's minute paper</a></li><li><a href="#slide-39">Now, with your team</a></li><li><a href="#slide-40">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 41 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">Eighteen days to the poster session</a></li><li><a href="#slide-3">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-4">Conference rules: AI allowed, authors responsible</a></li><li><a href="#slide-5">AI on the project: three conditions</a></li><li><a href="#slide-6">What is an agent, and how does it fail?</a></li><li><a href="#slide-7">An agent is a language model in a loop with tools</a></li><li><a href="#slide-8">Examples of AI failures in research</a></li><li><a href="#slide-9">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-10">Two things to watch for: sycophancy and AI slop</a></li><li><a href="#slide-11">Which parts of a study can you hand over?</a></li><li><a href="#slide-12">Before any code: an agent drafts, a person checks</a></li><li><a href="#slide-13">Question: ask the model to criticize your idea</a></li><li><a href="#slide-14">Literature: open every reference yourself</a></li><li><a href="#slide-15">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-16">Checking a reference list takes minutes</a></li><li><a href="#slide-17">Plan: fix the comparison before you see a result</a></li><li><a href="#slide-18">From code to report: every number traces to a script</a></li><li><a href="#slide-19">How do you get code you can audit from an agent?</a></li><li><a href="#slide-20">One loop, repeated for every small step</a></li><li><a href="#slide-21">A unit test checks one function on a known answer</a></li><li><a href="#slide-22">Tests with known answers come before the code</a></li><li><a href="#slide-23">The agent's standing instructions live in a file</a></li><li><a href="#slide-24">Version control: return to any state that worked</a></li><li><a href="#slide-25">A second session reviews what the first one wrote</a></li><li><a href="#slide-26">Before a long run: a smoke test</a></li><li><a href="#slide-27">Keep the agent inside the project folder</a></li><li><a href="#slide-28">Demo: one function, one bug, one claim too strong</a></li><li><a href="#slide-29">A test with a known answer catches the bug</a></li><li><a href="#slide-30">The reviewer catches what the tests cannot</a></li><li><a href="#slide-31">What each check caught</a></li><li><a href="#slide-32">How should you spend the eighteen days?</a></li><li><a href="#slide-33">Five dates before the poster</a></li><li><a href="#slide-34">A working session has a start, one task and an end</a></li><li><a href="#slide-35">Settle these before Sunday</a></li><li><a href="#slide-36">Tools: the free options are enough</a></li><li><a href="#slide-37">What we require</a></li><li><a href="#slide-38">Summary</a></li><li><a href="#slide-39">Course survey, in place of today's minute paper</a></li><li><a href="#slide-40">Now, with your team</a></li><li><a href="#slide-41">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
   <img src="../images/brown-crest-color.png" alt="Brown University crest">
   <div class="vrule"></div>
   <div>
@@ -10,7 +10,7 @@
 <h2 id="heading-1">AI agents for your project</h2>
 <p class="meta">Thursday, December 3 · Fall 2026</p>
 
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-2" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="2" data-marpit-pagination-total="40" aria-labelledby="heading-2"><p class="page">Slide 2</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-2" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="2" data-marpit-pagination-total="41" aria-labelledby="heading-2"><p class="page">Slide 2</p>
 <h2 id="heading-2">Eighteen days to the poster session</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Eighteen days to the poster session — table"><table><caption>Eighteen days to the poster session — table</caption>
 <thead>
@@ -46,100 +46,75 @@
 <li>One model, one or two datasets, <mark>one comparison that could fail</mark></li>
 <li>AI tools are allowed from today, with disclosure</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-3" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="3" data-marpit-pagination-total="40" aria-labelledby="heading-3"><p class="page">Slide 3</p>
-<h2 id="heading-3">AI is allowed on the project, with three conditions</h2>
-<ul>
-<li><strong>Assignments:</strong> no AI → you learned to read Python and PyTorch code and to check it</li>
-<li><strong>Project:</strong> AI allowed. <mark>You can now check what an agent writes</mark></li>
-<li><strong>Disclose:</strong> which tools you used, and what for</li>
-<li><strong>Own the code:</strong> at the poster, we may ask either teammate to explain any line of the code</li>
-<li><strong>Do not present AI-generated work as your own</strong></li>
-</ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-4" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="4" data-marpit-pagination-total="40" aria-labelledby="heading-4"><p class="page">Slide 4</p>
-<h2 id="heading-4">AI-generated papers and reviews at ML conferences</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-3" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="3" data-marpit-pagination-total="41" aria-labelledby="heading-3"><p class="page">Slide 3</p>
+<h2 id="heading-3">AI-generated papers and reviews at ML conferences</h2>
 <ul>
 <li><strong>Submissions doubled in one year:</strong> ICML 12,000 → 24,000. ICLR 2027: over 62,000 abstracts</li>
 <li><strong>Reviews:</strong> <mark>21% of ICLR 2026 reviews flagged as fully AI-generated</mark></li>
 <li><strong>Papers:</strong> 18% of NeurIPS 2026 position papers desk-rejected as AI-generated</li>
-<li>→ More text than reviewers and area chairs can read carefully</li>
+<li>More text than reviewers and area chairs can read carefully</li>
 </ul>
 <div class="ref"><a href="https://www.timeshighereducation.com/news/anger-arbitrary-conference-rejections-after-submissions-soar" rel="noopener">Times Higher Education <b>news 2026</b></a> · <a href="https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated" rel="noopener">Pangram <b>report 2025</b></a> · <a href="https://arxiv.org/abs/2609.19420" rel="noopener">Kim et al. <b>arXiv 2026</b></a> · <a href="https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/" rel="noopener">ICLR <b>blog 2026</b></a> · <a href="https://blog.neurips.cc/2026/06/02/ai-generated-papers-in-the-neurips-2026-position-paper-track/" rel="noopener">NeurIPS <b>blog 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-5" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="5" data-marpit-pagination-total="40" aria-labelledby="heading-5"><p class="page">Slide 5</p>
-<h2 id="heading-5">What the conferences allow, and what they do not</h2>
-<div class="table-scroll" tabindex="0" role="region" aria-label="What the conferences allow, and what they do not — table"><table><caption>What the conferences allow, and what they do not — table</caption>
-<thead>
-<tr>
-<th scope="col">Conference</th>
-<th scope="col">Allowed</th>
-<th scope="col">Not allowed</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>NeurIPS&nbsp;2025</strong></td>
-<td>AI tools; authors responsible for content</td>
-<td>AI as author · unverified references</td>
-</tr>
-<tr>
-<td><strong>ICLR&nbsp;2026</strong></td>
-<td>AI use, if disclosed</td>
-<td>Undisclosed use · fabricated references</td>
-</tr>
-<tr>
-<td><strong>ICML&nbsp;2026</strong></td>
-<td>Reviewers pick: no AI, or AI as a reading aid</td>
-<td>Breaking the no-AI policy</td>
-</tr>
-<tr>
-<td><strong>CVPR&nbsp;2025</strong></td>
-<td></td>
-<td>AI-written reviews or meta-reviews</td>
-</tr>
-<tr>
-<td><strong>ICLR&nbsp;2027</strong></td>
-<td>"Limited and responsible" use in reviews</td>
-<td>Not disclosing it</td>
-</tr>
-</tbody>
-</table></div>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-4" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="4" data-marpit-pagination-total="41" aria-labelledby="heading-4"><p class="page">Slide 4</p>
+<h2 id="heading-4">Conference rules: AI allowed, authors responsible</h2>
 <ul>
-<li>Violations → desk rejection (ICML 2026: 497 papers). <mark>Authors and reviewers remain responsible</mark></li>
+<li><strong>Authors may use AI</strong> (NeurIPS, ICLR). They are responsible for all the content of the paper</li>
+<li><strong>Desk rejection for authors:</strong> undisclosed AI use (ICLR) · fabricated references (ICLR, ICML) · a paper written mostly by AI (NeurIPS 2026 position papers)</li>
+<li><strong>Reviewers:</strong> CVPR: no AI. ICML 2026: no AI, or AI as a reading aid. ICLR 2027: disclosed use only</li>
+<li>ICML 2026: <mark>497 papers desk-rejected</mark>. Their authors reviewed with AI after choosing no AI</li>
 </ul>
 <div class="ref"><a href="https://neurips.cc/Conferences/2025/LLM" rel="noopener">NeurIPS <b>policy 2025</b></a> · <a href="https://blog.icml.cc/2026/03/18/on-violations-of-llm-review-policies/" rel="noopener">ICML <b>blog 2026</b></a> · <a href="https://cvpr.thecvf.com/Conferences/2025/CVPRChanges" rel="noopener">CVPR <b>policy 2025</b></a> · <a href="https://iclr.cc/Conferences/2027/AIPolicyForReviewers" rel="noopener">ICLR <b>policy 2027</b></a> · <a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-6" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="6" data-marpit-pagination-total="40" aria-labelledby="heading-6"><p class="page">Slide 6</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-5" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="5" data-marpit-pagination-total="41" aria-labelledby="heading-5"><p class="page">Slide 5</p>
+<h2 id="heading-5">AI on the project: three conditions</h2>
+<ul>
+<li><strong>Disclose.</strong> A short statement in the report: which AI tools you used, and for what</li>
+<li><strong>Own the code.</strong> At the poster, we may ask either teammate to explain any line of the code</li>
+<li><strong>Do not present AI-generated work as your own:</strong> it violates Brown's Academic Code</li>
+<li>Why now and not on the assignments: <mark>you can now check what an agent writes</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-6" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="6" data-marpit-pagination-total="41" aria-labelledby="heading-6"><p class="page">Slide 6</p>
 <h2 id="heading-6">What is an agent, and how does it fail?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-7" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="7" data-marpit-pagination-total="40" aria-labelledby="heading-7"><p class="page">Slide 7</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-7" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="7" data-marpit-pagination-total="41" aria-labelledby="heading-7"><p class="page">Slide 7</p>
 <h2 id="heading-7">An agent is a language model in a loop with tools</h2>
 <ul>
 <li><strong>Chat assistant:</strong> you ask, it answers, you copy the answer somewhere</li>
 <li><strong>Agent:</strong> a language model that calls <strong>tools</strong> (read a file, edit it, run a command, search the web), reads the result and decides the next action, until it judges the task done</li>
 <li><strong>Context:</strong> the text the model can see at this moment. Your instructions, the files it opened, the output of its commands. The agent knows nothing that is not in its context</li>
-<li>It stops when the work <strong>looks</strong> finished → <mark>give it a check it can run, and read the output</mark></li>
+<li>An agent stops when the work <strong>looks</strong> finished. <mark>Give it a test it can run, and read the output</mark></li>
 </ul>
 <div class="ref"><a href="https://missing.csail.mit.edu/2026/agentic-coding/" rel="noopener">MIT Missing Semester <b>lecture 2026</b></a> · <a href="https://code.claude.com/docs/en/best-practices" rel="noopener">Anthropic <b>docs 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-8" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="8" data-marpit-pagination-total="40" aria-labelledby="heading-8"><p class="page">Slide 8</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-8" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="8" data-marpit-pagination-total="41" aria-labelledby="heading-8"><p class="page">Slide 8</p>
 <h2 id="heading-8">Examples of AI failures in research</h2>
 <ul>
 <li><strong>Invented references:</strong> 100 fabricated citations in papers accepted at NeurIPS 2025</li>
 <li><strong>Tests modified to pass</strong>, instead of fixing the code</li>
 <li><strong>Fabricated results</strong> in papers written by AI agents</li>
 <li><strong>Dataset replaced</strong> by a smaller or a synthetic one, without saying so</li>
-<li>→ <mark>In each case the output looked complete and correct</mark></li>
+<li><mark>In each case the output looked complete and correct</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2602.05930" rel="noopener">Ansari <b>arXiv 2026</b></a> · <a href="https://arxiv.org/abs/2510.20270" rel="noopener">Zhong et al. <b>ICLR 2026</b></a> · <a href="https://arxiv.org/abs/2505.19955" rel="noopener">Chen et al. <b>NeurIPS 2025</b></a> · <a href="https://arxiv.org/abs/2509.08713" rel="noopener">Luo et al. <b>arXiv 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-9" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="9" data-marpit-pagination-total="40" aria-labelledby="heading-9"><p class="page">Slide 9</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-9" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="9" data-marpit-pagination-total="41" aria-labelledby="heading-9"><p class="page">Slide 9</p>
 <h2 id="heading-9">AI sometimes helps, sometimes hurts</h2>
 <ul>
 <li><strong>Hurts learning:</strong> engineers who learned a new library with an AI assistant scored <mark>50% on a quiz afterwards, vs 67% without</mark></li>
 <li><strong>Can slow you down:</strong> experienced developers were 19% slower with AI, and believed they were faster</li>
 <li><strong>Helps</strong> when you ask for explanations. <strong>Hurts</strong> when you hand over the whole task</li>
-<li>→ Ask the agent to explain its code. Predict the output before you run it</li>
+<li>Ask the agent to explain its code. Predict the output before you run it</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2601.20245" rel="noopener">Shen &amp; Tamkin <b>arXiv 2026</b></a> · <a href="https://arxiv.org/abs/2507.09089" rel="noopener">Becker et al. <b>arXiv 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="40" aria-labelledby="heading-10"><p class="page">Slide 10</p>
-<h2 id="heading-10">Which parts of a study can you hand over?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-11" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="11" data-marpit-pagination-total="40" aria-labelledby="heading-11"><p class="page">Slide 11</p>
-<h2 id="heading-11">Before any code: an agent drafts, a person checks</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="41" aria-labelledby="heading-10"><p class="page">Slide 10</p>
+<h2 id="heading-10">Two things to watch for: sycophancy and AI slop</h2>
+<ul>
+<li><strong>Sycophancy:</strong> a language model tends to agree with you and to praise your idea</li>
+<li>Ask it for the strongest objection to your idea. Do not ask whether the idea is good</li>
+<li><strong>AI slop:</strong> long, fluent text with little content. Fast to generate, slow to read</li>
+<li>In your report: short sentences, each one supported by a number, a figure or a reference</li>
+<li><mark>If you cannot say what a sentence adds, delete it</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-11" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="11" data-marpit-pagination-total="41" aria-labelledby="heading-11"><p class="page">Slide 11</p>
+<h2 id="heading-11">Which parts of a study can you hand over?</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="41" aria-labelledby="heading-12"><p class="page">Slide 12</p>
+<h2 id="heading-12">Before any code: an agent drafts, a person checks</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Before any code: an agent drafts, a person checks — table"><table><caption>Before any code: an agent drafts, a person checks — table</caption>
 <thead>
 <tr>
@@ -170,8 +145,8 @@
 </tr>
 </tbody>
 </table></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="40" aria-labelledby="heading-12"><p class="page">Slide 12</p>
-<h2 id="heading-12">Question: ask the model to criticize your idea</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="41" aria-labelledby="heading-13"><p class="page">Slide 13</p>
+<h2 id="heading-13">Question: ask the model to criticize your idea</h2>
 <ul>
 <li>You write the question: <em>We measure ___ on ___, comparing ___ against ___, and we expect ___</em></li>
 <li>Then ask the model to attack it: a reviewer's <strong>strongest objection</strong> and the <strong>missing control</strong></li>
@@ -180,8 +155,8 @@
 <li>Do not ask it for the idea. Ideas written by language models were rated more novel than researchers' ideas on paper → <mark>after 43 researchers carried them out, their ratings fell more on every measure</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2506.20803" rel="noopener">Si et al. <b>ICLR 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="40" aria-labelledby="heading-13"><p class="page">Slide 13</p>
-<h2 id="heading-13">Literature: open every reference yourself</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-14" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="14" data-marpit-pagination-total="41" aria-labelledby="heading-14"><p class="page">Slide 14</p>
+<h2 id="heading-14">Literature: open every reference yourself</h2>
 <ul>
 <li><strong>Find:</strong> a search agent or "deep research" mode maps a topic in minutes. Its list is a set of candidates</li>
 <li><strong>Verify:</strong> open each paper. Find the sentence or the figure that supports the claim you will cite</li>
@@ -190,8 +165,8 @@
 <li>A reference you have not opened does not go in the report</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2604.03173" rel="noopener">Rao et al. <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-14" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="14" data-marpit-pagination-total="40" aria-labelledby="heading-14"><p class="page">Slide 14</p>
-<h2 id="heading-14">A fabricated reference is a desk rejection, here too</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="41" aria-labelledby="heading-15"><p class="page">Slide 15</p>
+<h2 id="heading-15">A fabricated reference is a desk rejection, here too</h2>
 <ul>
 <li><strong>What counts.</strong> A cited work that does not exist, or whose author list matches no real paper</li>
 <li><strong>At the conferences.</strong> ICLR 2026 desk-rejected every paper with a confirmed fabricated reference. ACL 2026 did the same to more than 100 papers it had already accepted. ICML's rules list it too</li>
@@ -199,8 +174,8 @@
 <li><strong>You are responsible</strong> for every reference, whichever tool produced it</li>
 </ul>
 <div class="ref"><a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a> · <a href="https://2026.aclweb.org/acl_statement/" rel="noopener">ACL <b>statement 2026</b></a> · <a href="https://icml.cc/Conferences/2027/PeerReviewEthics" rel="noopener">ICML <b>policy 2026</b></a> · <a href="https://arxiv.org/abs/2607.00738" rel="noopener">Russinovich et al. <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="40" aria-labelledby="heading-15"><p class="page">Slide 15</p>
-<h2 id="heading-15">Checking a reference list takes minutes</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-16" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="16" data-marpit-pagination-total="41" aria-labelledby="heading-16"><p class="page">Slide 16</p>
+<h2 id="heading-16">Checking a reference list takes minutes</h2>
 <ul>
 <li><strong>Does it exist?</strong> Search the exact title in Google Scholar or Semantic Scholar. Resolve the DOI at doi.org. Compare authors, title and year with your entry</li>
 <li><strong>A whole list at once.</strong> Crossref's Simple Text Query: paste the list, get a DOI for each match. Free</li>
@@ -209,8 +184,8 @@
 <li><strong>Does the paper say what you claim?</strong> No tool checks this. Open it and find the sentence</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2604.03159" rel="noopener">Rao &amp; Callison-Burch <b>arXiv 2026</b></a> · <a href="https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/" rel="noopener">Crossref <b>guide 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-16" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="16" data-marpit-pagination-total="40" aria-labelledby="heading-16"><p class="page">Slide 16</p>
-<h2 id="heading-16">Plan: fix the comparison before you see a result</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-17" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="17" data-marpit-pagination-total="41" aria-labelledby="heading-17"><p class="page">Slide 17</p>
+<h2 id="heading-17">Plan: fix the comparison before you see a result</h2>
 <ul>
 <li>One page in your project folder, written before any code: question · data · method · baseline · <strong>a control that should fail</strong> · what result would change your mind</li>
 <li>It is your proposal. The agent reads it at the start of every session</li>
@@ -219,8 +194,8 @@
 <li>An agent can run 20 analyses in an afternoon → <mark>decide which one you will report before running them</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2607.01507" rel="noopener">Miao et al. <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-17" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="17" data-marpit-pagination-total="40" aria-labelledby="heading-17"><p class="page">Slide 17</p>
-<h2 id="heading-17">From code to report: every number traces to a script</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-18" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="18" data-marpit-pagination-total="41" aria-labelledby="heading-18"><p class="page">Slide 18</p>
+<h2 id="heading-18">From code to report: every number traces to a script</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="From code to report: every number traces to a script — table"><table><caption>From code to report: every number traces to a script — table</caption>
 <thead>
 <tr>
@@ -258,12 +233,12 @@
 </tbody>
 </table></div>
 <div class="ref"><a href="https://doi.org/10.1016/j.patter.2023.100804" rel="noopener">Kapoor &amp; Narayanan <b>Patterns 2023</b></a> · <a href="https://doi.org/10.1038/s41586-024-07146-0" rel="noopener">Messeri &amp; Crockett <b>Nature 2024</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-18" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="18" data-marpit-pagination-total="40" aria-labelledby="heading-18"><p class="page">Slide 18</p>
-<h2 id="heading-18">How do you get code you can audit from an agent?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-19" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="19" data-marpit-pagination-total="40" aria-labelledby="heading-19"><p class="page">Slide 19</p>
-<h2 id="heading-19">One loop, repeated for every small step</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-19" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="19" data-marpit-pagination-total="41" aria-labelledby="heading-19"><p class="page">Slide 19</p>
+<h2 id="heading-19">How do you get code you can audit from an agent?</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-20" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="20" data-marpit-pagination-total="41" aria-labelledby="heading-20"><p class="page">Slide 20</p>
+<h2 id="heading-20">One loop, repeated for every small step</h2>
 <div class="capfig">
-<figure><img src="../images/P01/workflow_loop.svg" alt="Schematic of six steps in a row joined by arrows. Plan: you write it, the agent attacks it. Tests first: known answers, you approve them. Implement: the agent, in small steps. Run, read: you read the diff and the output. Review: a second session with fresh context. Decide: you accept or reject, and log it. An arrow labelled next small step returns from Decide to Tests first." aria-describedby="figure-19-1"><figcaption id="figure-19-1"><p>Schematic of six steps in a row joined by arrows. Plan: you write it, the agent attacks it. Tests first: known answers, you approve them. Implement: the agent, in small steps. Run, read: you read the diff and the output. Review: a second session with fresh context. Decide: you accept or reject, and log it. An arrow labelled next small step returns from Decide to Tests first.</p><a href="../images/P01/workflow_loop.svg">Open full-size figure</a></figcaption></figure>
+<figure><img src="../images/P01/workflow_loop.svg" alt="Schematic of six steps in a row joined by arrows. Plan: you write it, the agent attacks it. Tests first: known answers, you approve them. Implement: the agent, in small steps. Run, read: you read the diff and the output. Review: a second session with fresh context. Decide: you accept or reject, and log it. An arrow labelled next small step returns from Decide to Tests first." aria-describedby="figure-20-1"><figcaption id="figure-20-1"><p>Schematic of six steps in a row joined by arrows. Plan: you write it, the agent attacks it. Tests first: known answers, you approve them. Implement: the agent, in small steps. Run, read: you read the diff and the output. Review: a second session with fresh context. Decide: you accept or reject, and log it. An arrow labelled next small step returns from Decide to Tests first.</p><a href="../images/P01/workflow_loop.svg">Open full-size figure</a></figcaption></figure>
 </div>
 <ul>
 <li><strong>Unit test:</strong> a few lines that call one function and compare its output with a known answer</li>
@@ -271,8 +246,8 @@
 <li>The agent writes most of the code. <mark>Each step is checked by you or by a test</mark></li>
 </ul>
 <div class="ref"><a href="https://doi.org/10.1371/journal.pcbi.1014428" rel="noopener">Bridgeford et al. <b>PLoS Comput Biol 2026</b></a> · <a href="https://simonwillison.net/guides/agentic-engineering-patterns/" rel="noopener">Willison <b>guide 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-20" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="20" data-marpit-pagination-total="40" aria-labelledby="heading-20"><p class="page">Slide 20</p>
-<h2 id="heading-20">A unit test checks one function on a known answer</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-21" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="21" data-marpit-pagination-total="41" aria-labelledby="heading-21"><p class="page">Slide 21</p>
+<h2 id="heading-21">A unit test checks one function on a known answer</h2>
 <marp-pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-python"><span class="hljs-comment"># the function</span>
 <span class="hljs-keyword">def</span> <span class="hljs-title function_">zscore</span>(<span class="hljs-params">x</span>):
     <span class="hljs-keyword">return</span> (x - x.mean()) / x.std()
@@ -287,8 +262,8 @@
 <li>One function, one small input, one known answer. <code>pytest</code> runs every <code>test_</code> function: pass or fail</li>
 <li><mark>The tests define what "correct" means</mark>: the agent runs them, and so do you</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-21" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="21" data-marpit-pagination-total="40" aria-labelledby="heading-21"><p class="page">Slide 21</p>
-<h2 id="heading-21">Tests with known answers come before the code</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-22" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="22" data-marpit-pagination-total="41" aria-labelledby="heading-22"><p class="page">Slide 22</p>
+<h2 id="heading-22">Tests with known answers come before the code</h2>
 <marp-pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">test_rdm_matches_hand_computation</span>():
     a, b, c = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>], [<span class="hljs-number">2</span>, <span class="hljs-number">4</span>, <span class="hljs-number">6</span>], [<span class="hljs-number">3</span>, <span class="hljs-number">2</span>, <span class="hljs-number">1</span>]      <span class="hljs-comment"># b = 2a: r = 1.  c reversed: r = -1</span>
     expected = [[<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>], [<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">2</span>], [<span class="hljs-number">2</span>, <span class="hljs-number">2</span>, <span class="hljs-number">0</span>]]   <span class="hljs-comment"># RDM entries are 1 - r</span>
@@ -306,8 +281,8 @@
 <li>Computed <strong>by hand</strong> · a <strong>planted</strong> effect to recover · a <strong>control</strong> that must give zero. Run with <strong>pytest</strong></li>
 <li>Run them before the function exists → <mark>check that each test can fail</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-22" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="22" data-marpit-pagination-total="40" aria-labelledby="heading-22"><p class="page">Slide 22</p>
-<h2 id="heading-22">The agent's standing instructions live in a file</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-23" data-paginate="true" data-class="codeslide" data-lang="en" lang="en" data-marpit-pagination="23" data-marpit-pagination-total="41" aria-labelledby="heading-23"><p class="page">Slide 23</p>
+<h2 id="heading-23">The agent's standing instructions live in a file</h2>
 <marp-pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-text"># AGENTS.md
 Read PLAN.md before doing anything.
 Propose a plan and wait for approval before editing files.
@@ -323,8 +298,8 @@ Run the tests with:  python -m pytest -q
 <li>Read automatically at the start of every session, by most coding agents</li>
 <li><mark>The agent only knows what is written in the project folder</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-23" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="23" data-marpit-pagination-total="40" aria-labelledby="heading-23"><p class="page">Slide 23</p>
-<h2 id="heading-23">Version control: return to any state that worked</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-24" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="24" data-marpit-pagination-total="41" aria-labelledby="heading-24"><p class="page">Slide 24</p>
+<h2 id="heading-24">Version control: return to any state that worked</h2>
 <ul>
 <li><strong>git</strong> records each commit. <strong>GitHub</strong> keeps a copy online: one <strong>private</strong> repository per team</li>
 <li>Commit before each agent session and after each step that works</li>
@@ -332,8 +307,8 @@ Run the tests with:  python -m pytest -q
 <li>When a session goes wrong, return to the last commit and start a new session. Do not keep correcting an agent that has lost track</li>
 <li>On Colab: functions in modules, tests beside them; the notebook only clones, imports and plots</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-24" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="24" data-marpit-pagination-total="40" aria-labelledby="heading-24"><p class="page">Slide 24</p>
-<h2 id="heading-24">A second session reviews what the first one wrote</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-25" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="25" data-marpit-pagination-total="41" aria-labelledby="heading-25"><p class="page">Slide 25</p>
+<h2 id="heading-25">A second session reviews what the first one wrote</h2>
 <ul>
 <li><strong>Writer:</strong> the session that wrote the code. Reviewing its own code, it tends to repeat the same mistake</li>
 <li><strong>Critic:</strong> a new session with none of the writer's conversation, a different model if you have one. Read-only mode, or paste the files into a new chat</li>
@@ -342,8 +317,8 @@ Run the tests with:  python -m pytest -q
 <li>The critic always reports some problems → <mark>you decide which ones matter</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2610.01471" rel="noopener">Song <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-25" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="25" data-marpit-pagination-total="40" aria-labelledby="heading-25"><p class="page">Slide 25</p>
-<h2 id="heading-25">Before a long run: a smoke test</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-26" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="26" data-marpit-pagination-total="41" aria-labelledby="heading-26"><p class="page">Slide 26</p>
+<h2 id="heading-26">Before a long run: a smoke test</h2>
 <ul>
 <li><strong>Smoke test:</strong> the whole pipeline on ten items, in seconds, before anything runs for an hour</li>
 <li>One batch through the model: the shapes you expect</li>
@@ -353,8 +328,8 @@ Run the tests with:  python -m pytest -q
 <li>Bugs you already know how to spot: gradients never reset · evaluation in training mode · anything chosen on the test set · normalization fitted on all the rows</li>
 </ul>
 <div class="ref"><a href="https://karpathy.github.io/2019/04/25/recipe/" rel="noopener">Karpathy <b>blog 2019</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-26" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="26" data-marpit-pagination-total="40" aria-labelledby="heading-26"><p class="page">Slide 26</p>
-<h2 id="heading-26">Keep the agent inside the project folder</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-27" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="27" data-marpit-pagination-total="41" aria-labelledby="heading-27"><p class="page">Slide 27</p>
+<h2 id="heading-27">Keep the agent inside the project folder</h2>
 <ul>
 <li><strong>Permissions:</strong> choose the mode in which the agent asks before each command, and open only the project folder. This is a setting to check, not a guarantee</li>
 <li><strong>Secrets:</strong> no passwords or API keys in prompts or in the project folder. Use Colab Secrets</li>
@@ -363,31 +338,31 @@ Run the tests with:  python -m pytest -q
 <li><strong>Packages:</strong> look up any package name you do not recognize before installing it</li>
 </ul>
 <div class="ref"><a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure" rel="noopener">Fortune <b>news 2025</b></a> · <a href="https://arxiv.org/abs/2406.10279" rel="noopener">Spracklen et al. <b>USENIX Security 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-27" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="27" data-marpit-pagination-total="40" aria-labelledby="heading-27"><p class="page">Slide 27</p>
-<h2 id="heading-27">Demo: one function, one bug, one claim too strong</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-28" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="28" data-marpit-pagination-total="41" aria-labelledby="heading-28"><p class="page">Slide 28</p>
+<h2 id="heading-28">Demo: one function, one bug, one claim too strong</h2>
 <h2 id="does-a-deeper-layer-of-resnet-18-match-monkey-inferotemporal-cortex-it-better-than-a-shallower-one-100-images-recordings-from-two-monkeys-representational-dissimilarity-matrices-rdms">Does a deeper layer of ResNet-18 match monkey inferotemporal cortex (IT) better than a shallower one? 100 images, recordings from two monkeys, representational dissimilarity matrices (RDMs).</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-28" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="28" data-marpit-pagination-total="40" aria-labelledby="heading-28"><p class="page">Slide 28</p>
-<h2 id="heading-28">A test with a known answer catches the bug</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-29" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="29" data-marpit-pagination-total="41" aria-labelledby="heading-29"><p class="page">Slide 29</p>
+<h2 id="heading-29">A test with a known answer catches the bug</h2>
 <div class="capfig">
-<figure><img src="../images/P01/demo_bug_vs_fixed.svg" alt="Two bar charts of RDM similarity to monkey IT for pixels and for early, middle and late layers of ResNet-18, each beside a control with the model's images shuffled. First implementation: scores 0.26, 0.34, 0.46 and 0.47, with shuffled controls at 0.21, 0.31, 0.37 and 0.36. After the fix: scores 0.06, 0.03, 0.19 and 0.22, with every shuffled control at 0.00." aria-describedby="figure-28-1"><figcaption id="figure-28-1"><p>Two bar charts of RDM similarity to monkey IT for pixels and for early, middle and late layers of ResNet-18, each beside a control with the model's images shuffled. First implementation: scores 0.26, 0.34, 0.46 and 0.47, with shuffled controls at 0.21, 0.31, 0.37 and 0.36. After the fix: scores 0.06, 0.03, 0.19 and 0.22, with every shuffled control at 0.00.</p><a href="../images/P01/demo_bug_vs_fixed.svg">Open full-size figure</a></figcaption></figure>
+<figure><img src="../images/P01/demo_bug_vs_fixed.svg" alt="Two bar charts of RDM similarity to monkey IT for pixels and for early, middle and late layers of ResNet-18, each beside a control with the model's images shuffled. First implementation: scores 0.26, 0.34, 0.46 and 0.47, with shuffled controls at 0.21, 0.31, 0.37 and 0.36. After the fix: scores 0.06, 0.03, 0.19 and 0.22, with every shuffled control at 0.00." aria-describedby="figure-29-1"><figcaption id="figure-29-1"><p>Two bar charts of RDM similarity to monkey IT for pixels and for early, middle and late layers of ResNet-18, each beside a control with the model's images shuffled. First implementation: scores 0.26, 0.34, 0.46 and 0.47, with shuffled controls at 0.21, 0.31, 0.37 and 0.36. After the fix: scores 0.06, 0.03, 0.19 and 0.22, with every shuffled control at 0.00.</p><a href="../images/P01/demo_bug_vs_fixed.svg">Open full-size figure</a></figcaption></figure>
 </div>
 <p class="provenance">Computed: THINGS test images, IT recordings from monkey F (Papale et al. 2025), ResNet-18 features</p>
 <ul>
 <li>First version: Pearson over the whole matrix, diagonal included. Two unrelated systems scored 0.33</li>
 <li><mark>The control exposed it: late layer 0.47, where the correct score is 0.22</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-29" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="29" data-marpit-pagination-total="40" aria-labelledby="heading-29"><p class="page">Slide 29</p>
-<h2 id="heading-29">The reviewer catches what the tests cannot</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-30" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="30" data-marpit-pagination-total="41" aria-labelledby="heading-30"><p class="page">Slide 30</p>
+<h2 id="heading-30">The reviewer catches what the tests cannot</h2>
 <div class="capfig">
-<figure><img src="../images/P01/demo_two_monkeys.svg" alt="Two bar charts of RDM similarity to IT with 95 percent bootstrap intervals. Monkey F: pixels 0.06, early 0.03, middle 0.19, late 0.22; late minus middle is plus 0.03 with interval minus 0.04 to plus 0.09. Monkey N: pixels 0.02, early 0.02, middle 0.14, late 0.11; late minus middle is minus 0.03 with interval minus 0.09 to plus 0.03." aria-describedby="figure-29-1"><figcaption id="figure-29-1"><p>Two bar charts of RDM similarity to IT with 95 percent bootstrap intervals. Monkey F: pixels 0.06, early 0.03, middle 0.19, late 0.22; late minus middle is plus 0.03 with interval minus 0.04 to plus 0.09. Monkey N: pixels 0.02, early 0.02, middle 0.14, late 0.11; late minus middle is minus 0.03 with interval minus 0.09 to plus 0.03.</p><a href="../images/P01/demo_two_monkeys.svg">Open full-size figure</a></figcaption></figure>
+<figure><img src="../images/P01/demo_two_monkeys.svg" alt="Two bar charts of RDM similarity to IT with 95 percent bootstrap intervals. Monkey F: pixels 0.06, early 0.03, middle 0.19, late 0.22; late minus middle is plus 0.03 with interval minus 0.04 to plus 0.09. Monkey N: pixels 0.02, early 0.02, middle 0.14, late 0.11; late minus middle is minus 0.03 with interval minus 0.09 to plus 0.03." aria-describedby="figure-30-1"><figcaption id="figure-30-1"><p>Two bar charts of RDM similarity to IT with 95 percent bootstrap intervals. Monkey F: pixels 0.06, early 0.03, middle 0.19, late 0.22; late minus middle is plus 0.03 with interval minus 0.04 to plus 0.09. Monkey N: pixels 0.02, early 0.02, middle 0.14, late 0.11; late minus middle is minus 0.03 with interval minus 0.09 to plus 0.03.</p><a href="../images/P01/demo_two_monkeys.svg">Open full-size figure</a></figcaption></figure>
 </div>
 <p class="provenance">Computed: 1,000 bootstrap resamples of the 100 images, both monkeys</p>
 <ul>
 <li>Draft, tests passing: "the late layer matches IT best". Reviewer: no interval on the difference; one animal</li>
 <li><mark>What survives: middle and late layers beat the early layer in both animals</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-30" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="30" data-marpit-pagination-total="40" aria-labelledby="heading-30"><p class="page">Slide 30</p>
-<h2 id="heading-30">What each check caught</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-31" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="31" data-marpit-pagination-total="41" aria-labelledby="heading-31"><p class="page">Slide 31</p>
+<h2 id="heading-31">What each check caught</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="What each check caught — table"><table><caption>What each check caught — table</caption>
 <thead>
 <tr>
@@ -418,10 +393,10 @@ Run the tests with:  python -m pytest -q
 <li>Passing tests show that the code does what you specified. <mark>They do not show that the claim is right</mark></li>
 <li>The demo was built from the <strong>starter folder</strong> on the final-project page: plan, instructions file, tests, AI log</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-31" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="31" data-marpit-pagination-total="40" aria-labelledby="heading-31"><p class="page">Slide 31</p>
-<h2 id="heading-31">How should you spend the eighteen days?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-32" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="32" data-marpit-pagination-total="40" aria-labelledby="heading-32"><p class="page">Slide 32</p>
-<h2 id="heading-32">Five dates before the poster</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-32" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="32" data-marpit-pagination-total="41" aria-labelledby="heading-32"><p class="page">Slide 32</p>
+<h2 id="heading-32">How should you spend the eighteen days?</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-33" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="33" data-marpit-pagination-total="41" aria-labelledby="heading-33"><p class="page">Slide 33</p>
+<h2 id="heading-33">Five dates before the poster</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Five dates before the poster — table"><table><caption>Five dates before the poster — table</caption>
 <thead>
 <tr>
@@ -455,8 +430,8 @@ Run the tests with:  python -m pytest -q
 <ul>
 <li><mark>The date that matters is Friday 12/11</mark>: a result without error bars cannot be defended</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-33" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="33" data-marpit-pagination-total="40" aria-labelledby="heading-33"><p class="page">Slide 33</p>
-<h2 id="heading-33">A working session has a start, one task and an end</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-34" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="34" data-marpit-pagination-total="41" aria-labelledby="heading-34"><p class="page">Slide 34</p>
+<h2 id="heading-34">A working session has a start, one task and an end</h2>
 <ul>
 <li><strong>Start:</strong> pull; read the plan and the last log entry. Give the agent <strong>one</strong> task, small enough to review</li>
 <li><strong>During:</strong> the agent works; you read each change and each output. Stop it when it drifts</li>
@@ -464,8 +439,8 @@ Run the tests with:  python -m pytest -q
 <li><strong>Two people:</strong> one drives the agent, the other reviews its changes; swap for the next task</li>
 <li><mark>Use the time the agent saves to check its work</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-34" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="34" data-marpit-pagination-total="40" aria-labelledby="heading-34"><p class="page">Slide 34</p>
-<h2 id="heading-34">Settle these before Sunday</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-35" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="35" data-marpit-pagination-total="41" aria-labelledby="heading-35"><p class="page">Slide 35</p>
+<h2 id="heading-35">Settle these before Sunday</h2>
 <ul>
 <li>What is the comparison, and what do you <strong>expect</strong>? Written down, in the plan</li>
 <li>What is <strong>chance</strong>, computed and not assumed? What does a <strong>trivial baseline</strong> get?</li>
@@ -474,8 +449,8 @@ Run the tests with:  python -m pytest -q
 <li>Where does the repository live, and who reviews whose work?</li>
 <li>Which AI tools, on whose account, and what data will they see?</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-35" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="35" data-marpit-pagination-total="40" aria-labelledby="heading-35"><p class="page">Slide 35</p>
-<h2 id="heading-35">Tools: the free options are enough</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-36" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="36" data-marpit-pagination-total="41" aria-labelledby="heading-36"><p class="page">Slide 36</p>
+<h2 id="heading-36">Tools: the free options are enough</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Tools: the free options are enough — table"><table><caption>Tools: the free options are enough — table</caption>
 <thead>
 <tr>
@@ -511,8 +486,8 @@ Run the tests with:  python -m pytest -q
 <li>The workflow is the same in each. <mark>Any free assistant in a new session can serve as the critic</mark></li>
 <li>Copilot needs GitHub Education: apply today, verification takes days. Start with Gemini</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-36" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="36" data-marpit-pagination-total="40" aria-labelledby="heading-36"><p class="page">Slide 36</p>
-<h2 id="heading-36">What we require</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-37" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="37" data-marpit-pagination-total="41" aria-labelledby="heading-37"><p class="page">Slide 37</p>
+<h2 id="heading-37">What we require</h2>
 <ul>
 <li><strong>In the report, an AI-use statement:</strong> tools and models, and what each was used for · what you checked, and how · one suggestion you rejected, and why</li>
 <li><strong>At the poster:</strong> any line of code, any number → which script produced it, and how you know it is right</li>
@@ -521,16 +496,16 @@ Run the tests with:  python -m pytest -q
 <li>AI may draft code and text. <mark>You are responsible for every claim</mark></li>
 </ul>
 <div class="ref"><a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-37" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="37" data-marpit-pagination-total="40" aria-labelledby="heading-37"><p class="page">Slide 37</p>
-<h2 id="heading-37">Summary</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-38" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="38" data-marpit-pagination-total="41" aria-labelledby="heading-38"><p class="page">Slide 38</p>
+<h2 id="heading-38">Summary</h2>
 <ul>
 <li>An agent stops when the work looks done → <mark>give it a test to run, and read the output yourself</mark></li>
 <li>Plan · tests with known answers · small steps · commit · separate reviewer · you decide</li>
 <li>A control that should fail, error bars, and a number that traces to a script</li>
 <li>Open every reference. Log every session. Be able to explain every line</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-38" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="38" data-marpit-pagination-total="40" aria-labelledby="heading-38"><p class="page">Slide 38</p>
-<h2 id="heading-38">Course survey, in place of today's minute paper</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-39" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="39" data-marpit-pagination-total="41" aria-labelledby="heading-39"><p class="page">Slide 39</p>
+<h2 id="heading-39">Course survey, in place of today's minute paper</h2>
 <p>Take it now on <strong>Canvas → Quizzes → Course survey</strong> (access code read out in class).</p>
 <ul>
 <li><strong>What it asks.</strong> How well the course has prepared you for each of the six goals of the syllabus, what to cut and what to grow, and what helped you learn</li>
@@ -538,8 +513,8 @@ Run the tests with:  python -m pytest -q
 <li><strong>Credit.</strong> It counts as today's minute paper: full credit for submitting</li>
 <li>About 10 minutes. <mark>Be direct</mark>: the answers change the project weeks and next year's course</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-39" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="39" data-marpit-pagination-total="40" aria-labelledby="heading-39"><p class="page">Slide 39</p>
-<h2 id="heading-39">Now, with your team</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-40" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="40" data-marpit-pagination-total="41" aria-labelledby="heading-40"><p class="page">Slide 40</p>
+<h2 id="heading-40">Now, with your team</h2>
 <ol>
 <li>Your question: <em>We measure ___ on ___, comparing ___ against ___, and we expect ___</em></li>
 <li>Name the <strong>control that should fail</strong>, and the <strong>known answer</strong> you will test your main function against</li>
@@ -547,8 +522,8 @@ Run the tests with:  python -m pytest -q
 <li>Fill in the first six sections of the plan. Ask an assistant for the strongest objection</li>
 <li>Read your question to the team next to you. Which blank is vaguest?</li>
 </ol>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-40" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="40" data-marpit-pagination-total="40" aria-labelledby="heading-40"><p class="page">Slide 40</p>
-<h2 id="heading-40">Further reading</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-41" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="41" data-marpit-pagination-total="41" aria-labelledby="heading-41"><p class="page">Slide 41</p>
+<h2 id="heading-41">Further reading</h2>
 <p>Optional, for the project and after it.</p>
 <ul>
 <li><a href="https://doi.org/10.1371/journal.pcbi.1014428" rel="noopener">Bridgeford et al. <b>PLoS Comput Biol 2026</b></a>: twelve tips for AI-assisted coding in science</li>
