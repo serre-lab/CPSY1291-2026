@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 27 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">Eighteen days to the poster session</a></li><li><a href="#slide-3">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-4">Conference rules: AI allowed, authors responsible</a></li><li><a href="#slide-5">There is no accepted recipe for working with AI</a></li><li><a href="#slide-6">AI on the project: three conditions</a></li><li><a href="#slide-7">What is an agent, and how does it fail?</a></li><li><a href="#slide-8">An agent is a language model in a loop with tools</a></li><li><a href="#slide-9">Examples of AI failures in research</a></li><li><a href="#slide-10">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-11">Two things to watch for: sycophancy and AI slop</a></li><li><a href="#slide-12">Which parts of a study can you hand over?</a></li><li><a href="#slide-13">Before any code: what AI can do, what stays with you</a></li><li><a href="#slide-14">Tips for the question: ask the model to criticize your idea</a></li><li><a href="#slide-15">Tips for the literature: open every reference yourself</a></li><li><a href="#slide-16">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-17">How I check the references in my own papers</a></li><li><a href="#slide-18">How should you spend the eighteen days?</a></li><li><a href="#slide-19">From a rough idea to a poster: coarse to fine</a></li><li><a href="#slide-20">For Sunday: one paragraph. For Tuesday: a few papers</a></li><li><a href="#slide-21">Tools: the free options are enough</a></li><li><a href="#slide-22">What we require</a></li><li><a href="#slide-23">Your GitHub repository is part of the project</a></li><li><a href="#slide-24">Be skeptical, and trust your own judgment</a></li><li><a href="#slide-25">Course survey, in place of today's minute paper</a></li><li><a href="#slide-26">Now, with your team</a></li><li><a href="#slide-27">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agents for your project · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>AI agents for your project</h1><p>Reader-friendly version of the 25 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P01_agents-for-your-project.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">AI agents for your project</a></li><li><a href="#slide-2">AI on the project: allowed, not required</a></li><li><a href="#slide-3">Eighteen days to the poster session</a></li><li><a href="#slide-4">AI-generated papers and reviews at ML conferences</a></li><li><a href="#slide-5">Conference rules: AI allowed, authors responsible</a></li><li><a href="#slide-6">There is no accepted recipe for working with AI</a></li><li><a href="#slide-7">What is an agent, and how does it fail?</a></li><li><a href="#slide-8">An agent is a language model in a loop with tools</a></li><li><a href="#slide-9">Examples of AI failures in research</a></li><li><a href="#slide-10">AI sometimes helps, sometimes hurts</a></li><li><a href="#slide-11">Two things to watch for: sycophancy and AI slop</a></li><li><a href="#slide-12">Which parts of a study can you hand over?</a></li><li><a href="#slide-13">Before any code: what AI can do, what stays with you</a></li><li><a href="#slide-14">Tips for the question: ask the model to criticize your idea</a></li><li><a href="#slide-15">Tips for the literature: open every reference yourself</a></li><li><a href="#slide-16">A fabricated reference is a desk rejection, here too</a></li><li><a href="#slide-17">How I check the references in my own papers</a></li><li><a href="#slide-18">How should you spend the eighteen days?</a></li><li><a href="#slide-19">For Sunday: one paragraph. For Tuesday: a few papers</a></li><li><a href="#slide-20">Tools: the free options are enough</a></li><li><a href="#slide-21">Your GitHub repository is part of the project</a></li><li><a href="#slide-22">Be skeptical, and trust your own judgment</a></li><li><a href="#slide-23">Course survey, in place of today's minute paper</a></li><li><a href="#slide-24">Now, with your team</a></li><li><a href="#slide-25">Further reading</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
   <img src="../images/brown-crest-color.png" alt="Brown University crest">
   <div class="vrule"></div>
   <div>
@@ -10,8 +10,17 @@
 <h2 id="heading-1">AI agents for your project</h2>
 <p class="meta">Thursday, December 3 · Fall 2026</p>
 
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-2" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="2" data-marpit-pagination-total="27" aria-labelledby="heading-2"><p class="page">Slide 2</p>
-<h2 id="heading-2">Eighteen days to the poster session</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-2" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="2" data-marpit-pagination-total="25" aria-labelledby="heading-2"><p class="page">Slide 2</p>
+<h2 id="heading-2">AI on the project: allowed, not required</h2>
+<ul>
+<li><mark>You do not have to use AI</mark>. If you prefer to do everything yourself, that is fine</li>
+<li>If you use it, <strong>disclose</strong> it: a short statement in the report saying which tools, and for what</li>
+<li><strong>Own the code:</strong> at the poster, we may ask either teammate to explain any line of the code</li>
+<li><strong>No fabricated references:</strong> one in the report or on the poster means a zero for it</li>
+<li>Presenting AI-generated work as your own violates Brown's Academic Code</li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-3" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="3" data-marpit-pagination-total="25" aria-labelledby="heading-3"><p class="page">Slide 3</p>
+<h2 id="heading-3">Eighteen days to the poster session</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Eighteen days to the poster session — table"><table><caption>Eighteen days to the poster session — table</caption>
 <thead>
 <tr>
@@ -46,8 +55,8 @@
 <li>Next week is Reading Period. The course still meets</li>
 <li><mark>No coding before Tuesday</mark>: first the ideas and the literature</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-3" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="3" data-marpit-pagination-total="27" aria-labelledby="heading-3"><p class="page">Slide 3</p>
-<h2 id="heading-3">AI-generated papers and reviews at ML conferences</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-4" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="4" data-marpit-pagination-total="25" aria-labelledby="heading-4"><p class="page">Slide 4</p>
+<h2 id="heading-4">AI-generated papers and reviews at ML conferences</h2>
 <ul>
 <li><strong>Submissions doubled in one year:</strong> ICML 12,000 → 24,000. ICLR 2027: over 62,000 abstracts</li>
 <li><strong>Reviews:</strong> <mark>21% of ICLR 2026 reviews flagged as fully AI-generated</mark></li>
@@ -55,8 +64,8 @@
 <li>More text than reviewers and area chairs can read carefully</li>
 </ul>
 <div class="ref"><a href="https://www.timeshighereducation.com/news/anger-arbitrary-conference-rejections-after-submissions-soar" rel="noopener">Times Higher Education <b>news 2026</b></a> · <a href="https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated" rel="noopener">Pangram <b>report 2025</b></a> · <a href="https://arxiv.org/abs/2609.19420" rel="noopener">Kim et al. <b>arXiv 2026</b></a> · <a href="https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/" rel="noopener">ICLR <b>blog 2026</b></a> · <a href="https://blog.neurips.cc/2026/06/02/ai-generated-papers-in-the-neurips-2026-position-paper-track/" rel="noopener">NeurIPS <b>blog 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-4" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="4" data-marpit-pagination-total="27" aria-labelledby="heading-4"><p class="page">Slide 4</p>
-<h2 id="heading-4">Conference rules: AI allowed, authors responsible</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-5" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="5" data-marpit-pagination-total="25" aria-labelledby="heading-5"><p class="page">Slide 5</p>
+<h2 id="heading-5">Conference rules: AI allowed, authors responsible</h2>
 <ul>
 <li><strong>Authors may use AI</strong> (NeurIPS, ICLR). They are responsible for all the content of the paper</li>
 <li><strong>Desk rejection for authors:</strong> undisclosed AI use (ICLR) · fabricated references (ICLR, ICML) · a paper written mostly by AI (NeurIPS 2026 position papers)</li>
@@ -64,8 +73,8 @@
 <li>ICML 2026: <mark>497 papers desk-rejected</mark>. Their authors reviewed with AI after choosing no AI</li>
 </ul>
 <div class="ref"><a href="https://neurips.cc/Conferences/2025/LLM" rel="noopener">NeurIPS <b>policy 2025</b></a> · <a href="https://blog.icml.cc/2026/03/18/on-violations-of-llm-review-policies/" rel="noopener">ICML <b>blog 2026</b></a> · <a href="https://cvpr.thecvf.com/Conferences/2025/CVPRChanges" rel="noopener">CVPR <b>policy 2025</b></a> · <a href="https://iclr.cc/Conferences/2027/AIPolicyForReviewers" rel="noopener">ICLR <b>policy 2027</b></a> · <a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-5" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="5" data-marpit-pagination-total="27" aria-labelledby="heading-5"><p class="page">Slide 5</p>
-<h2 id="heading-5">There is no accepted recipe for working with AI</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-6" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="6" data-marpit-pagination-total="25" aria-labelledby="heading-6"><p class="page">Slide 6</p>
+<h2 id="heading-6">There is no accepted recipe for working with AI</h2>
 <ul>
 <li>The conferences have not settled on a policy. Each has its own rules, and they change every year</li>
 <li>Blogs and GitHub are full of recipes, prompts and "skills" that claim you must do X and Y</li>
@@ -73,17 +82,9 @@
 <li>Over-engineered prompts are often counterproductive</li>
 <li><mark>Everybody is still figuring it out</mark>. Try it: see what works, what does not, and where it breaks</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-6" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="6" data-marpit-pagination-total="27" aria-labelledby="heading-6"><p class="page">Slide 6</p>
-<h2 id="heading-6">AI on the project: three conditions</h2>
-<ul>
-<li><strong>Disclose.</strong> A short statement in the report: which AI tools you used, and for what</li>
-<li><strong>Own the code.</strong> At the poster, we may ask either teammate to explain any line of the code</li>
-<li><strong>Do not present AI-generated work as your own:</strong> it violates Brown's Academic Code</li>
-<li>Why now and not on the assignments: <mark>you can now check what an agent writes</mark></li>
-</ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-7" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="7" data-marpit-pagination-total="27" aria-labelledby="heading-7"><p class="page">Slide 7</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-7" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="7" data-marpit-pagination-total="25" aria-labelledby="heading-7"><p class="page">Slide 7</p>
 <h2 id="heading-7">What is an agent, and how does it fail?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-8" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="8" data-marpit-pagination-total="27" aria-labelledby="heading-8"><p class="page">Slide 8</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-8" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="8" data-marpit-pagination-total="25" aria-labelledby="heading-8"><p class="page">Slide 8</p>
 <h2 id="heading-8">An agent is a language model in a loop with tools</h2>
 <ul>
 <li><strong>Chat assistant:</strong> you ask, it answers, you copy the answer somewhere</li>
@@ -92,7 +93,7 @@
 <li>An agent stops when the work <strong>looks</strong> finished. <mark>Give it a test it can run, and read the output</mark></li>
 </ul>
 <div class="ref"><a href="https://missing.csail.mit.edu/2026/agentic-coding/" rel="noopener">MIT Missing Semester <b>lecture 2026</b></a> · <a href="https://code.claude.com/docs/en/best-practices" rel="noopener">Anthropic <b>docs 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-9" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="9" data-marpit-pagination-total="27" aria-labelledby="heading-9"><p class="page">Slide 9</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-9" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="9" data-marpit-pagination-total="25" aria-labelledby="heading-9"><p class="page">Slide 9</p>
 <h2 id="heading-9">Examples of AI failures in research</h2>
 <ul>
 <li><strong>Invented references:</strong> 100 fabricated citations in papers accepted at NeurIPS 2025</li>
@@ -102,7 +103,7 @@
 <li><mark>In each case the output looked complete and correct</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2602.05930" rel="noopener">Ansari <b>arXiv 2026</b></a> · <a href="https://arxiv.org/abs/2510.20270" rel="noopener">Zhong et al. <b>ICLR 2026</b></a> · <a href="https://arxiv.org/abs/2505.19955" rel="noopener">Chen et al. <b>NeurIPS 2025</b></a> · <a href="https://arxiv.org/abs/2509.08713" rel="noopener">Luo et al. <b>arXiv 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="27" aria-labelledby="heading-10"><p class="page">Slide 10</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="25" aria-labelledby="heading-10"><p class="page">Slide 10</p>
 <h2 id="heading-10">AI sometimes helps, sometimes hurts</h2>
 <ul>
 <li><strong>Hurts learning:</strong> engineers who learned a new library with an AI assistant scored <mark>50% on a quiz afterwards, vs 67% without</mark></li>
@@ -111,18 +112,18 @@
 <li>Ask the agent to explain its code. Predict the output before you run it</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2601.20245" rel="noopener">Shen &amp; Tamkin <b>arXiv 2026</b></a> · <a href="https://arxiv.org/abs/2507.09089" rel="noopener">Becker et al. <b>arXiv 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-11" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="11" data-marpit-pagination-total="27" aria-labelledby="heading-11"><p class="page">Slide 11</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-11" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="11" data-marpit-pagination-total="25" aria-labelledby="heading-11"><p class="page">Slide 11</p>
 <h2 id="heading-11">Two things to watch for: sycophancy and AI slop</h2>
 <ul>
 <li><strong>Sycophancy:</strong> a language model tends to agree with you and to praise your idea</li>
-<li>Ask it for the strongest objection to your idea. Do not ask whether the idea is good</li>
+<li>Tip: ask it what could be wrong with your idea, not whether the idea is good</li>
 <li><strong>AI slop:</strong> long, fluent text with little content. Fast to generate, slow to read</li>
 <li>In your report: short sentences, each one supported by a number, a figure or a reference</li>
-<li><mark>If you cannot say what a sentence adds, delete it</mark></li>
+<li><mark>Support your claims, and cut repetition</mark></li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="27" aria-labelledby="heading-12"><p class="page">Slide 12</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="25" aria-labelledby="heading-12"><p class="page">Slide 12</p>
 <h2 id="heading-12">Which parts of a study can you hand over?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="27" aria-labelledby="heading-13"><p class="page">Slide 13</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="25" aria-labelledby="heading-13"><p class="page">Slide 13</p>
 <h2 id="heading-13">Before any code: what AI can do, what stays with you</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Before any code: what AI can do, what stays with you — table"><table><caption>Before any code: what AI can do, what stays with you — table</caption>
 <thead>
@@ -150,7 +151,7 @@
 </tr>
 </tbody>
 </table></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-14" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="14" data-marpit-pagination-total="27" aria-labelledby="heading-14"><p class="page">Slide 14</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-14" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="14" data-marpit-pagination-total="25" aria-labelledby="heading-14"><p class="page">Slide 14</p>
 <h2 id="heading-14">Tips for the question: ask the model to criticize your idea</h2>
 <ul>
 <li>Start from your own idea. Then ask the model for the strongest objection a reviewer would make</li>
@@ -159,7 +160,7 @@
 <li>Ideas generated by language models looked more novel than researchers' ideas, and <mark>turned out worse once researchers carried them out</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2506.20803" rel="noopener">Si et al. <b>ICLR 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="27" aria-labelledby="heading-15"><p class="page">Slide 15</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="25" aria-labelledby="heading-15"><p class="page">Slide 15</p>
 <h2 id="heading-15">Tips for the literature: open every reference yourself</h2>
 <ul>
 <li><strong>Find:</strong> a search agent or "deep research" mode finds papers in minutes. Check each one before citing it</li>
@@ -169,7 +170,7 @@
 <li>A reference you have not opened does not go in the report</li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2604.03173" rel="noopener">Rao et al. <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-16" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="16" data-marpit-pagination-total="27" aria-labelledby="heading-16"><p class="page">Slide 16</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-16" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="16" data-marpit-pagination-total="25" aria-labelledby="heading-16"><p class="page">Slide 16</p>
 <h2 id="heading-16">A fabricated reference is a desk rejection, here too</h2>
 <ul>
 <li><strong>What counts.</strong> A cited work that does not exist, or whose author list matches no real paper</li>
@@ -178,7 +179,7 @@
 <li><strong>You are responsible</strong> for every reference, whichever tool produced it</li>
 </ul>
 <div class="ref"><a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a> · <a href="https://2026.aclweb.org/acl_statement/" rel="noopener">ACL <b>statement 2026</b></a> · <a href="https://icml.cc/Conferences/2027/PeerReviewEthics" rel="noopener">ICML <b>policy 2026</b></a> · <a href="https://arxiv.org/abs/2607.00738" rel="noopener">Russinovich et al. <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-17" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="17" data-marpit-pagination-total="27" aria-labelledby="heading-17"><p class="page">Slide 17</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-17" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="17" data-marpit-pagination-total="25" aria-labelledby="heading-17"><p class="page">Slide 17</p>
 <h2 id="heading-17">How I check the references in my own papers</h2>
 <ul>
 <li>Every reference is <strong>looked up by its DOI or arXiv number</strong>, never typed from memory</li>
@@ -188,54 +189,19 @@
 <li><mark>An AI agent runs these lookups for me. I read the papers</mark></li>
 </ul>
 <div class="ref"><a href="https://arxiv.org/abs/2604.03159" rel="noopener">Rao &amp; Callison-Burch <b>arXiv 2026</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-18" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="18" data-marpit-pagination-total="27" aria-labelledby="heading-18"><p class="page">Slide 18</p>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-18" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="18" data-marpit-pagination-total="25" aria-labelledby="heading-18"><p class="page">Slide 18</p>
 <h2 id="heading-18">How should you spend the eighteen days?</h2>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-19" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="19" data-marpit-pagination-total="27" aria-labelledby="heading-19"><p class="page">Slide 19</p>
-<h2 id="heading-19">From a rough idea to a poster: coarse to fine</h2>
-<div class="table-scroll" tabindex="0" role="region" aria-label="From a rough idea to a poster: coarse to fine — table"><table><caption>From a rough idea to a poster: coarse to fine — table</caption>
-<thead>
-<tr>
-<th scope="col">When</th>
-<th scope="col">What</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>By Sun&nbsp;12/6</strong></td>
-<td>one paragraph: the general question that interests you. <strong>No coding</strong></td>
-</tr>
-<tr>
-<td><strong>By Tue&nbsp;12/8</strong></td>
-<td>a few papers read, the literature identified, possible questions</td>
-</tr>
-<tr>
-<td><strong>Tue&nbsp;12/8, Thu&nbsp;12/10</strong></td>
-<td>in class: demo of coding with an agent; we narrow the question with you</td>
-</tr>
-<tr>
-<td><strong>Week of 12/14</strong></td>
-<td>most of the work, with a coding agent</td>
-</tr>
-<tr>
-<td><strong>Mon&nbsp;12/21</strong></td>
-<td>poster session and two-page report</td>
-</tr>
-</tbody>
-</table></div>
-<ul>
-<li>I do not expect a great idea the first time. <mark>Tell us what interests you: we help you make it a question</mark></li>
-</ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-20" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="20" data-marpit-pagination-total="27" aria-labelledby="heading-20"><p class="page">Slide 20</p>
-<h2 id="heading-20">For Sunday: one paragraph. For Tuesday: a few papers</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-19" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="19" data-marpit-pagination-total="25" aria-labelledby="heading-19"><p class="page">Slide 19</p>
+<h2 id="heading-19">For Sunday: one paragraph. For Tuesday: a few papers</h2>
 <ul>
 <li><strong>Sunday:</strong> one paragraph per team, in broad strokes. No details needed</li>
 <li>The general question you are interested in, or what you want to learn</li>
 <li><strong>Tuesday:</strong> you have read a few papers and identified the relevant literature</li>
-<li>You come with possible questions. We help you choose one</li>
-<li><mark>No coding until Tuesday</mark></li>
+<li>I do not expect a great idea the first time. <mark>Tell us what interests you: we help you make it a question</mark></li>
+<li>No coding until Tuesday</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-21" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="21" data-marpit-pagination-total="27" aria-labelledby="heading-21"><p class="page">Slide 21</p>
-<h2 id="heading-21">Tools: the free options are enough</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-20" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="20" data-marpit-pagination-total="25" aria-labelledby="heading-20"><p class="page">Slide 20</p>
+<h2 id="heading-20">Tools: the free options are enough</h2>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Tools: the free options are enough — table"><table><caption>Tools: the free options are enough — table</caption>
 <thead>
 <tr>
@@ -276,17 +242,8 @@
 <li>Copilot needs GitHub Education: apply today, verification takes days</li>
 <li><strong>Need more compute?</strong> Ask on Ed for GCP credits (Google's GPUs). A TA will reply</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-22" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="22" data-marpit-pagination-total="27" aria-labelledby="heading-22"><p class="page">Slide 22</p>
-<h2 id="heading-22">What we require</h2>
-<ul>
-<li><strong>In the report:</strong> a short statement saying which AI tools you used, and for what</li>
-<li><strong>At the poster:</strong> either of you can explain the code, and where each number comes from</li>
-<li><strong>A fabricated reference</strong> in the report or on the poster: desk rejection, a zero for it</li>
-<li>AI may draft code and text. <mark>You are responsible for every claim</mark></li>
-</ul>
-<div class="ref"><a href="https://blog.iclr.cc/2025/11/19/iclr-2026-response-to-llm-generated-papers-and-reviews/" rel="noopener">ICLR <b>blog 2025</b></a></div>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-23" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="23" data-marpit-pagination-total="27" aria-labelledby="heading-23"><p class="page">Slide 23</p>
-<h2 id="heading-23">Your GitHub repository is part of the project</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-21" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="21" data-marpit-pagination-total="25" aria-labelledby="heading-21"><p class="page">Slide 21</p>
+<h2 id="heading-21">Your GitHub repository is part of the project</h2>
 <ul>
 <li>One <strong>private GitHub repository</strong> per team, shared with the teaching staff, from Tuesday 12/8</li>
 <li>Push your work regularly. We read the commit history</li>
@@ -294,8 +251,8 @@
 <li>Keep data, passwords and API keys out of the repository</li>
 <li><strong>New to GitHub?</strong> Ask a TA for a short tutorial</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-24" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="24" data-marpit-pagination-total="27" aria-labelledby="heading-24"><p class="page">Slide 24</p>
-<h2 id="heading-24">Be skeptical, and trust your own judgment</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-22" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="22" data-marpit-pagination-total="25" aria-labelledby="heading-22"><p class="page">Slide 22</p>
+<h2 id="heading-22">Be skeptical, and trust your own judgment</h2>
 <ul>
 <li>Do not "vibe code". Read and check everything the AI produces</li>
 <li>Review the literature yourself</li>
@@ -304,8 +261,8 @@
 <li>AI can then help you answer them faster</li>
 <li><mark>You do not have to use AI</mark>. If you prefer to do everything yourself, that is fine</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-25" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="25" data-marpit-pagination-total="27" aria-labelledby="heading-25"><p class="page">Slide 25</p>
-<h2 id="heading-25">Course survey, in place of today's minute paper</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-23" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="23" data-marpit-pagination-total="25" aria-labelledby="heading-23"><p class="page">Slide 23</p>
+<h2 id="heading-23">Course survey, in place of today's minute paper</h2>
 <p>Take it now on <strong>Canvas → Quizzes → Course survey</strong> (access code read out in class).</p>
 <ul>
 <li><strong>What it asks.</strong> How well the course has prepared you for each of the six goals of the syllabus, what to cut and what to grow, and what helped you learn</li>
@@ -313,16 +270,16 @@
 <li><strong>Credit.</strong> It counts as today's minute paper: full credit for submitting</li>
 <li>About 10 minutes. <mark>Be direct</mark>: the answers change the project weeks and next year's course</li>
 </ul>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-26" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="26" data-marpit-pagination-total="27" aria-labelledby="heading-26"><p class="page">Slide 26</p>
-<h2 id="heading-26">Now, with your team</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-24" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="24" data-marpit-pagination-total="25" aria-labelledby="heading-24"><p class="page">Slide 24</p>
+<h2 id="heading-24">Now, with your team</h2>
 <ol>
 <li>What are you interested in? Agree on two or three candidate ideas</li>
-<li>For each idea, ask an assistant for the closest published paper. Open it and read the abstract</li>
+<li>For each idea, find the closest published paper (an assistant can help). Open it and read the abstract</li>
 <li>Write a first rough paragraph for Sunday</li>
 <li>No coding yet</li>
 </ol>
-<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-27" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="27" data-marpit-pagination-total="27" aria-labelledby="heading-27"><p class="page">Slide 27</p>
-<h2 id="heading-27">Further reading</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-25" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="25" data-marpit-pagination-total="25" aria-labelledby="heading-25"><p class="page">Slide 25</p>
+<h2 id="heading-25">Further reading</h2>
 <p>Optional, for the project and after it.</p>
 <ul>
 <li><a href="https://doi.org/10.1371/journal.pcbi.1014428" rel="noopener">Bridgeford et al. <b>PLoS Comput Biol 2026</b></a>: twelve tips for AI-assisted coding in science</li>
