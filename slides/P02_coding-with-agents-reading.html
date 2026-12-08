@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coding with AI agents · reader-friendly version · CPSY 1291</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#faf9f5;color:#334155;font:1.125rem/1.65 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem}h1,h2,h3{color:#1e293b;line-height:1.25}h1{font-size:2.2rem}h2{font-size:1.8rem}h3{font-size:1.3rem}a{color:#80431c;text-underline-offset:.16em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0969da;outline-offset:4px}.skip{display:block;padding:.5rem 2rem}section{padding:1.5rem 0 2.5rem;border-bottom:2px solid #64748b;scroll-margin-top:1rem}section>.page{font-size:1rem}.row,.col{display:block}.lockup img{width:4rem}.vrule{display:none}.eyebrow,.meta{font-size:1rem}.ref{margin-top:1rem;color:#334155;font-size:1rem}img{max-width:100%;height:auto}figure{margin:1.5rem 0}figcaption{padding:.7rem 0}figcaption p{margin:.5rem 0}details{border:1px solid #64748b;padding:.8rem;margin:1rem 0}summary{cursor:pointer;font-weight:600}.table-scroll,.math-scroll{max-width:100%;overflow:auto}.table-scroll:focus{outline:3px solid #0969da}table{border-collapse:collapse;width:100%;font-size:1rem}caption{text-align:left;font-weight:600;padding:.7rem 0}th,td{padding:.5rem;border:1px solid #64748b;text-align:left}thead th{background:#e9edf0}code,pre{font-size:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e9edf0;padding:1rem}.katex-display{display:block;margin:1.5rem 0}math{font-size:1.1em}.toc{columns:2;column-gap:2rem}.toc li{break-inside:avoid;margin:.3rem 0}.back{font-size:1rem}@media(max-width:600px){main{padding:1rem}.toc{columns:1}h1{font-size:1.8rem}h2{font-size:1.5rem}}@media print{details{break-inside:avoid}.skip,.back{display:none}}</style></head><body><a class="skip" href="#content">Skip to lecture content</a><main id="content"><h1>Coding with AI agents</h1><p>Reader-friendly version of the 20 lecture slides: the lecture content in normal flow, with figure descriptions and data tables where the figure carries data. <a href="P02_coding-with-agents.html">Open the presentation</a>.</p><nav aria-label="Lecture contents" id="contents"><h2>Contents</h2><ol class="toc"><li><a href="#slide-1">Coding with AI agents</a></li><li><a href="#slide-2">Extra work counts now, not after final grades</a></li><li><a href="#slide-3">Today: get your experiment coded, with an AI</a></li><li><a href="#slide-4">Quick tips for coding with an AI</a></li><li><a href="#slide-5">My tip: the interesting result first, then the controls</a></li><li><a href="#slide-6">Demo: are better vision models more like people?</a></li><li><a href="#slide-7">My proposal: one paragraph, like yours</a></li><li><a href="#slide-8">Step 1: look for the data</a></li><li><a href="#slide-9">Step 2: get the data in place, and check it</a></li><li><a href="#slide-10">Step 3: choose the models</a></li><li><a href="#slide-11">Step 4: ask for a plan</a></li><li><a href="#slide-12">Step 5: the first function, and only that one</a></li><li><a href="#slide-13">Step 6: a unit test for that function</a></li><li><a href="#slide-14">Step 7: the next function, the same way</a></li><li><a href="#slide-15">Step 8: the result</a></li><li><a href="#slide-16">Step 9: a control</a></li><li><a href="#slide-17">Step 10: an audit, other AIs look for bugs</a></li><li><a href="#slide-18">Step 11: a critic, the other AIs question the claim</a></li><li><a href="#slide-19">On your setup: two ways to do the same thing</a></li><li><a href="#slide-20">Now, with your team</a></li></ol></nav><section id="slide-1" data-class="lectitle" data-lang="en" lang="en" aria-labelledby="heading-1"><p class="page">Slide 1</p><div class="lockup">
+  <img src="../images/brown-crest-color.png" alt="Brown University crest">
+  <div class="vrule"></div>
+  <div>
+    <span class="code">CPSY 1291</span>
+    <span class="name">Computational Methods for Mind, Brain &amp; Behavior</span>
+  </div>
+</div>
+<div class="eyebrow">Final project · Second work session</div>
+<h2 id="heading-1">Coding with AI agents</h2>
+<p class="meta">Tuesday, December 8 · Fall 2026</p>
+
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-2" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="2" data-marpit-pagination-total="20" aria-labelledby="heading-2"><p class="page">Slide 2</p>
+<h2 id="heading-2">Extra work counts now, not after final grades</h2>
+<ul>
+<li>Every semester, one or two students come to see me after the final grades are out</li>
+<li>They worked hard, they wanted an A, and they did not get it. They ask if they can do extra work</li>
+<li><strong>The answer is always no</strong></li>
+<li>Third assignment and second exam: grades expected this week. You will know where you stand</li>
+<li><mark>My suggestion: put the extra work into the final project</mark></li>
+<li>I will take it into consideration, and may give a few bonus points if that moves you up one letter grade</li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-3" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="3" data-marpit-pagination-total="20" aria-labelledby="heading-3"><p class="page">Slide 3</p>
+<h2 id="heading-3">Today: get your experiment coded, with an AI</h2>
+<ul>
+<li><strong>Ask the AI for a plan.</strong> Then <mark>build the experiment one small piece at a time</mark></li>
+<li>You wrote this kind of code in the assignments. You can tell when the AI gets it wrong</li>
+<li>The TAs and I will stop by each team to help</li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-4" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="4" data-marpit-pagination-total="20" aria-labelledby="heading-4"><p class="page">Slide 4</p>
+<h2 id="heading-4">Quick tips for coding with an AI</h2>
+<ul>
+<li><strong>Plan first, in small steps.</strong> Each step is something you can run and check</li>
+<li><strong>Give the AI context:</strong> what you want, where the data are. Long conversation? Start a new one</li>
+<li><strong>Watch what the AI does.</strong> Going in the wrong direction? Stop it, and start again</li>
+<li><strong>Review the code.</strong> Ask the AI to explain it. An AI reports success even when the code is wrong</li>
+<li><strong>Ask for a test of each function:</strong> an input for which you know the answer. Then read the test</li>
+<li><strong>Improve the code in small steps,</strong> one clear goal at a time</li>
+</ul>
+<div class="ref"><a href="https://doi.org/10.1371/journal.pcbi.1014428" rel="noopener">Bridgeford et al. <b>PLoS Comput Biol 2026</b></a></div>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-5" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="5" data-marpit-pagination-total="20" aria-labelledby="heading-5"><p class="page">Slide 5</p>
+<h2 id="heading-5">My tip: the interesting result first, then the controls</h2>
+<ul>
+<li>An AI likes to start with checks, baselines and controls</li>
+<li>Tell it you want the main result first: the shortest path to the effect you are excited about</li>
+<li><mark>Start with something interesting and exciting scientifically</mark></li>
+<li>Then come the controls: what else could explain the result?</li>
+<li><em>"Give me a plan. Main result first, then the controls. No code yet."</em></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-6" data-paginate="true" data-class="lead" data-lang="en" lang="en" data-marpit-pagination="6" data-marpit-pagination-total="20" aria-labelledby="heading-6"><p class="page">Slide 6</p>
+<h2 id="heading-6">Demo: are better vision models more like people?</h2>
+<h2 id="imagenet-accuracy-vs-human-odd-one-out-judgments-things">ImageNet accuracy vs. human odd-one-out judgments (THINGS)</h2>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-7" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="7" data-marpit-pagination-total="20" aria-labelledby="heading-7"><p class="page">Slide 7</p>
+<h2 id="heading-7">My proposal: one paragraph, like yours</h2>
+<p>I am interested in whether vision models that are better at recognizing objects are also more like people. Models have become much more accurate on ImageNet over the past ten years. Do they also see objects more the way we do?</p>
+<p>I will use the THINGS odd-one-out judgments (Hebart et al.): a person sees three objects and picks the one that does not belong. For a range of vision models, from older convolutional networks to recent transformers, I will measure how often each model picks the same odd one out as people, and ask whether that agreement goes up or down with ImageNet accuracy.</p>
+<div class="ref"><a href="https://doi.org/10.7554/eLife.82580" rel="noopener">Hebart et al. <b>eLife 2023</b></a></div>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-8" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="8" data-marpit-pagination-total="20" aria-labelledby="heading-8"><p class="page">Slide 8</p>
+<h2 id="heading-8">Step 1: look for the data</h2>
+<ul>
+<li><em>"Read my proposal."</em></li>
+<li><em>"Look for the THINGS odd-one-out data and show me what you found."</em></li>
+<li><em>"Don't download anything yet."</em></li>
+<li><strong>Your project:</strong> not sure which data? Ask the AI which public datasets fit your question</li>
+<li><mark>Have the AI show you what it found before it downloads anything</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-9" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="9" data-marpit-pagination-total="20" aria-labelledby="heading-9"><p class="page">Slide 9</p>
+<h2 id="heading-9">Step 2: get the data in place, and check it</h2>
+<ul>
+<li><em>"Use the copy I already have."</em></li>
+<li><em>"Check that everything is correct and tell me what we have."</em></li>
+<li><strong>Your project:</strong> ask the AI to download the data into a data folder in your project, and to check it</li>
+<li><mark>Know what is in the data before any analysis</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-10" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="10" data-marpit-pagination-total="20" aria-labelledby="heading-10"><p class="page">Slide 10</p>
+<h2 id="heading-10">Step 3: choose the models</h2>
+<ul>
+<li><em>"Which models should I use? I want a range, from older ones to recent ones."</em></li>
+<li><em>"Do I already have features for some of them? Look."</em></li>
+<li><strong>Your project:</strong> start with models from the assignments: ResNet-18, ResNet-50, DINOv2, CLIP</li>
+<li><mark>Ask what already exists before you compute anything new</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-11" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="11" data-marpit-pagination-total="20" aria-labelledby="heading-11"><p class="page">Slide 11</p>
+<h2 id="heading-11">Step 4: ask for a plan</h2>
+<ul>
+<li><em>"Give me a plan. Main result first, then the controls."</em></li>
+<li><em>"Tell me which functions you will write, and what each one is for."</em></li>
+<li><em>"No code yet."</em></li>
+<li><mark>Read the plan. Change what you would not do</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-12" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="12" data-marpit-pagination-total="20" aria-labelledby="heading-12"><p class="page">Slide 12</p>
+<h2 id="heading-12">Step 5: the first function, and only that one</h2>
+<ul>
+<li><em>"Start with the first function on your list. Just that one."</em></li>
+<li><em>"Tell me what it does."</em></li>
+<li><mark>One function at a time: each piece is small enough to read</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-13" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="13" data-marpit-pagination-total="20" aria-labelledby="heading-13"><p class="page">Slide 13</p>
+<h2 id="heading-13">Step 6: a unit test for that function</h2>
+<ul>
+<li><em>"Now one unit test for this function, short enough that I can read it."</em></li>
+<li><em>"Why is the expected answer right?"</em></li>
+<li><em>"Run it."</em></li>
+<li><mark>Keep a test when you can say what would make it fail</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-14" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="14" data-marpit-pagination-total="20" aria-labelledby="heading-14"><p class="page">Slide 14</p>
+<h2 id="heading-14">Step 7: the next function, the same way</h2>
+<ul>
+<li><em>"Good. Next function, and its test."</em></li>
+<li><mark>Stop the AI if it writes more than you asked for</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-15" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="15" data-marpit-pagination-total="20" aria-labelledby="heading-15"><p class="page">Slide 15</p>
+<h2 id="heading-15">Step 8: the result</h2>
+<ul>
+<li><em>"Now run the main result. Show me the figure."</em></li>
+<li><mark>Look at the figure before you read the AI's summary</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-16" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="16" data-marpit-pagination-total="20" aria-labelledby="heading-16"><p class="page">Slide 16</p>
+<h2 id="heading-16">Step 9: a control</h2>
+<ul>
+<li><em>"What's the most important control here? Tell me before you do it."</em></li>
+<li><em>"Do it, with the data we have here."</em></li>
+<li><mark>The controls come now, after the result</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-17" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="17" data-marpit-pagination-total="20" aria-labelledby="heading-17"><p class="page">Slide 17</p>
+<h2 id="heading-17">Step 10: an audit, other AIs look for bugs</h2>
+<ul>
+<li><em>"Ask Codex and Cursor to audit the code, separately. Look for bugs, nothing else."</em></li>
+<li><em>"Give them the files, not your opinion."</em></li>
+<li><em>"Show me their reports as they are."</em></li>
+<li><strong>Your project:</strong> only one AI? Open a new conversation and give it the code</li>
+<li><mark>The audit checks the code. The critic, next, checks the claim</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-18" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="18" data-marpit-pagination-total="20" aria-labelledby="heading-18"><p class="page">Slide 18</p>
+<h2 id="heading-18">Step 11: a critic, the other AIs question the claim</h2>
+<ul>
+<li><em>"Now ask them to act as critics."</em></li>
+<li><em>"I want to conclude that more accurate models agree less with people."</em></li>
+<li><em>"Is that supported? What could be wrong?"</em></li>
+<li><em>"Show me their reports as they are."</em></li>
+<li><mark>A critic always finds problems. You decide which ones matter</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-19" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="19" data-marpit-pagination-total="20" aria-labelledby="heading-19"><p class="page">Slide 19</p>
+<h2 id="heading-19">On your setup: two ways to do the same thing</h2>
+<ul>
+<li><strong>Nothing to install:</strong> a chat assistant in one window, Colab in the other</li>
+<li>Ask, paste the code into a cell, run it, paste the error back</li>
+<li><strong>A coding agent on your laptop:</strong> it edits and runs the files itself</li>
+<li>Free options: GitHub Copilot for students, Google Antigravity</li>
+<li><strong>Need a GPU?</strong> Write the code with the AI, run the heavy part on Colab</li>
+<li><mark>The requests are the same either way</mark></li>
+</ul>
+<p class="back"><a href="#contents">Return to contents</a></p></section><section id="slide-20" data-paginate="true" data-class="air" data-lang="en" lang="en" data-marpit-pagination="20" data-marpit-pagination-total="20" aria-labelledby="heading-20"><p class="page">Slide 20</p>
+<h2 id="heading-20">Now, with your team</h2>
+<ol>
+<li>Give your proposal to an AI. Get the data, choose the models, then ask for a plan</li>
+<li>Ask it to build the first small step toward the result you are excited about</li>
+<li>Run it, look at what comes out, ask for the next step</li>
+<li>Call us over: we help you narrow the question</li>
+</ol>
+<p class="back"><a href="#contents">Return to contents</a></p></section></main></body></html>
