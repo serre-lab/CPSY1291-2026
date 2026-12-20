@@ -1,7 +1,7 @@
-<!doctype html><meta charset="utf-8">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Attention playground: one query, three keys — CPSY 1291</title>
 <style>
- :root{--ink:#1E293B;--taupe:#8A7E70;--mag:#B5396B;--grn:#3F7A6B;--blue:#3E6D8E;--gold:#F2C14E;--bg:#FDFBF7;--mute:#C9C2B8}
+ :root{--ink:#1E293B;--taupe:#716556;--mag:#B5396B;--grn:#3F7A6B;--blue:#3E6D8E;--gold:#F2C14E;--bg:#FDFBF7;--mute:#C9C2B8}
  body{margin:0;font:15px/1.45 Lora,Georgia,serif;color:var(--ink);background:var(--bg)}
  .page{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:12px}
  canvas{background:#fff;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.12);display:block}
@@ -31,6 +31,14 @@
  body.embed button{font-size:22px;padding:8px 14px}
  body.embed th,body.embed td{padding:6px 10px}
  body.embed .bar{height:18px}
+
+@media (max-width: 700px) {
+  body:not(.embed) .page {grid-template-columns:minmax(0,1fr)}
+  body:not(.embed) #plane, body:not(.embed) #out {max-width:100%;height:auto}
+  body:not(.embed) .row2 {flex-wrap:wrap}
+  body:not(.embed) .panel {overflow-wrap:anywhere}
+  body:not(.embed) th, body:not(.embed) td {padding:3px}
+}
 </style>
 <div class="page">
   <canvas id="plane" width="840" height="840" aria-label="A plane with the three keys as arrows and the query as a magenta arrow you can drag"></canvas>
@@ -71,7 +79,7 @@ const VALUES = [[1, 0], [0, 1], [0.5, 0.5]];
 const QUERIES = [[0, 1], [1, 1], [1, 0]];
 const START = QUERIES[2];
 const D = 2;
-const C = {ink: '#1E293B', taupe: '#8A7E70', mag: '#B5396B', grn: '#3F7A6B', blue: '#3E6D8E', grid: '#EFEAE2', mute: '#C9C2B8'};
+const C = {ink: '#1E293B', taupe: '#716556', mag: '#B5396B', grn: '#3F7A6B', blue: '#3E6D8E', grid: '#EFEAE2', mute: '#C9C2B8'};
 let q = START.slice(), asking = 2, useScale = true, useMask = true;
 
 if (new URLSearchParams(location.search).get('embed') === '1') document.body.classList.add('embed');

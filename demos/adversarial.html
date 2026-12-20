@@ -36,6 +36,18 @@ canvas{display:block;width:340px;height:340px;border:1px solid #d9d4cc;backgroun
 @media (max-width:1300px){canvas{width:min(340px,28vw);height:min(340px,28vw)}.op{width:14px;font-size:28px}.panel h2{white-space:normal;height:auto;text-align:center;max-width:28vw;font-size:16px}.panel h2 small{display:block;font-size:13px}.bars{grid-template-columns:minmax(110px,180px) minmax(150px,55vw) 60px}.bars .hd{white-space:normal}.slider{min-width:0;width:min(560px,90vw)}.foot{flex-direction:column;gap:2px}.foot p{white-space:normal}}
 .foot p{margin:0;white-space:nowrap}#status{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 html[data-embed] .foot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+@media (max-width: 700px) {
+  body:not(.embed) .foot p, body:not(.embed) #status, body:not(.embed) .bars .nm {white-space:normal;overflow-wrap:anywhere}
+  body:not(.embed) .panel h2 {max-width:100%}
+  body:not(.embed) .row, body:not(.embed) .foot {flex-direction:column}
+  body:not(.embed) .controls .grp, body:not(.embed) .slider .top, body:not(.embed) .bars .hd {flex-wrap:wrap;white-space:normal}
+  body:not(.embed) .controls, body:not(.embed) .grp, body:not(.embed) .slider, body:not(.embed) .panel, body:not(.embed) .row, body:not(.embed) .bars, body:not(.embed) button {min-width:0;max-width:100%}
+  body:not(.embed) .bars {grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;width:100%}
+  body:not(.embed) .panel h2 {height:auto;white-space:normal}
+  body:not(.embed) canvas {width:min(340px,90vw);height:auto}
+  body:not(.embed) .op {padding:0}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.dataset.embed='1';</script>
 <script src="adversarial_data.js"></script>

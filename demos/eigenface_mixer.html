@@ -31,7 +31,7 @@ h1{margin:0 0 4px;font-size:28px;color:var(--ink)}
 .tabs button,.btn,button.chip{
   font:inherit;font-size:18px;color:var(--ink);background:var(--paper);
   border:1px solid var(--slate);border-radius:4px;padding:6px 14px;min-height:40px;cursor:pointer}
-.tabs button[aria-pressed=true],button.chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.tabs button[aria-selected=true],button.chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
 .btn:hover,.tabs button:hover,button.chip:hover{border-color:var(--blue)}
 .panel{display:none;min-height:0}
 .panel.active{display:flex;flex-direction:column;flex:1;min-height:0}
@@ -117,6 +117,10 @@ body.static .k-controls input,body.static .mix input{pointer-events:none}
   .plane-frame, .plane-frame svg{min-height:360px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@media (max-width: 700px) {
+  body:not(.embed) .mix .sliders {grid-template-columns:minmax(0,1fr)}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');</script>
 </head>
@@ -128,9 +132,9 @@ body.static .k-controls input,body.static .mix input{pointer-events:none}
   Escape exits when embedded.</p>
 
   <div class="tabs" role="tablist" aria-label="Eigenface views">
-    <button type="button" role="tab" id="tab-mix" aria-controls="panel-mix" aria-pressed="true" data-tab="mix">Mix</button>
-    <button type="button" role="tab" id="tab-k" aria-controls="panel-k" aria-pressed="false" data-tab="k">k</button>
-    <button type="button" role="tab" id="tab-plane" aria-controls="panel-plane" aria-pressed="false" data-tab="plane">Plane</button>
+    <button type="button" role="tab" id="tab-mix" aria-controls="panel-mix" aria-selected="true" data-tab="mix">Mix</button>
+    <button type="button" role="tab" id="tab-k" aria-controls="panel-k" aria-selected="false" data-tab="k">k</button>
+    <button type="button" role="tab" id="tab-plane" aria-controls="panel-plane" aria-selected="false" data-tab="plane">Plane</button>
   </div>
 
   <section class="panel active" id="panel-mix" role="tabpanel" aria-labelledby="tab-mix">
@@ -523,7 +527,7 @@ function setTab(name){
     const on=t===name;
     panel.classList.toggle('active',on);
     panel.hidden=!on;
-    tab.setAttribute('aria-pressed',on?'true':'false');
+    tab.tabIndex=on?0:-1;
     tab.setAttribute('aria-selected',on?'true':'false');
   });
   if(name==='mix') updateMix();
@@ -532,6 +536,15 @@ function setTab(name){
 }
 document.querySelectorAll('.tabs [data-tab]').forEach(b=>{
   b.addEventListener('click',()=>setTab(b.dataset.tab));
+  b.addEventListener('keydown',e=>{
+    const tabs=[...b.parentElement.querySelectorAll('[role="tab"]')];
+    const i=tabs.indexOf(b), n=tabs.length;
+    const next={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+    if(next===undefined) return;
+    e.preventDefault();
+    setTab(tabs[next].dataset.tab);
+    tabs[next].focus();
+  });
 });
 
 document.getElementById('footer').textContent=D.source;

@@ -70,6 +70,15 @@
  body.embed .info{flex:1 1 400px}
  body.embed #describe{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);padding:0;border:0;margin:0}
  .foot{padding:0 16px 12px;color:var(--taupe);font-size:16px}
+
+@media (max-width: 700px) {
+  body:not(.embed) .left .card {overflow:auto}
+  body:not(.embed) #mx {max-width:none}
+  body:not(.embed) .left {flex:1 1 100%}
+  body:not(.embed) .gridwrap {max-width:100%;overflow:auto;padding:4px}
+  body:not(.embed) .sline, body:not(.embed) #kcrank, body:not(.embed) #ktnote {white-space:normal}
+  body:not(.embed) svg, body:not(.embed) select, body:not(.embed) button {max-width:100%}
+}
 </style>
 <body>
 <div class="page" id="page">
@@ -83,14 +92,14 @@
   </div>
   <div class="bar-row" role="group" aria-label="Jump to a head"><span class="lab">strongest:</span>
    <button data-jump="prev">previous-token</button><button data-jump="induction">induction</button><button data-jump="sink">sink</button></div>
-  <div class="card"><svg id="mx" width="684" height="560" role="img" aria-labelledby="mxt"><title id="mxt">Attention weights</title></svg></div>
+  <div class="card" tabindex="0" role="group" aria-label="Scrollable attention matrix"><svg id="mx" width="684" height="560" role="img" aria-labelledby="mxt"><title id="mxt">Attention weights</title></svg></div>
  </div>
  <div class="right">
   <div class="cols">
    <div class="gridwrap">
     <div class="gtitle">All 144 heads, one cell per head<br><span class="lab">block 0–11 down · head 0–11 across · color:</span></div>
     <div class="bar-row" id="gbtns" role="group" aria-label="Measure shown in the grid"></div>
-    <div class="card"><div id="grid" role="grid" aria-label="Overview of the 144 heads, one cell per head: rows are blocks 0 to 11, columns are heads 0 to 11. Arrow keys move, Enter selects."></div></div>
+    <div class="card"><div id="grid" role="group" aria-label="Overview of the 144 heads, one cell per head: rows are blocks 0 to 11, columns are heads 0 to 11. Arrow keys move, Enter selects."></div></div>
     <div class="legend"><span id="gname">induction weight:</span><span>0</span><span class="sw" aria-hidden="true"></span><span id="gmax">1</span><span>&nbsp;★ = strongest</span></div>
    </div>
    <div class="info">

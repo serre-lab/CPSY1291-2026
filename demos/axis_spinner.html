@@ -97,6 +97,12 @@ body.static .frame canvas{cursor:default}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+@media (max-width: 700px) {
+  body:not(.embed) canvas {max-width:100%}
+  body:not(.embed) .ctl {flex-wrap:wrap;max-width:100%;min-width:0}
+  body:not(.embed) .ctl select, body:not(.embed) .ctl input {min-width:0;max-width:100%}
+}
 </style>
 <script>
 (()=>{const q=new URLSearchParams(location.search);

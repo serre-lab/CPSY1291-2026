@@ -87,6 +87,11 @@ body.embed .plotrow .canvas-frame,html.embed .plotrow .canvas-frame{aspect-ratio
 @media(max-width:900px){.plotrow{flex-direction:column}.plotrow .canvas-frame{width:100%;height:auto}}
 .stage > .panel:first-child{justify-content:center}   /* image centred against the plot */
 .stage > .panel:first-child h2{margin-bottom:8px}
+
+@media (max-width: 700px) {
+  body:not(.embed) .ctl {flex-wrap:wrap;max-width:100%;min-width:0}
+  body:not(.embed) .ctl select, body:not(.embed) .ctl input {min-width:0;max-width:100%}
+}
 </style>
 <script>
 (function(){

@@ -11,6 +11,14 @@ canvas{background:#fff;border:1px solid #d9d4cc}
 button{font:inherit;padding:6px 14px;border:1px solid #c9c2b7;border-radius:8px;background:#fff;cursor:pointer}
 button.primary{background:var(--gold);border-color:var(--gold)}
 .stat{font-size:16px;color:var(--muted);min-width:300px;text-align:center}.stat b{color:var(--ink);font-variant-numeric:tabular-nums;display:inline-block;min-width:48px}
+
+@media (max-width: 700px) {
+  body:not(.embed) main {grid-template-columns:minmax(0,1fr)}
+  body:not(.embed) .controls, body:not(.embed) .controls label {flex-wrap:wrap;white-space:normal;min-width:0;max-width:100%}
+  body:not(.embed) .controls select, body:not(.embed) .controls input {min-width:0;max-width:100%}
+  body:not(.embed) .panel h2, body:not(.embed) .stat, body:not(.embed) .pos {height:auto;white-space:normal;min-width:0;max-width:100%}
+  body:not(.embed) canvas {max-width:100%;height:auto!important;box-sizing:border-box}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.dataset.embed='1';</script>
 <script src="template_matching_data.js"></script></head><body><main>

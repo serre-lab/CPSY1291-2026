@@ -64,6 +64,12 @@ html.embed .face-picker canvas{width:58px;height:58px}
 @media(max-width:1260px){
   .panel{grid-template-columns:1fr}
 }
+
+@media (max-width: 700px) {
+  body:not(.embed) .layout, body:not(.embed) .sliders {grid-template-columns:minmax(0,1fr)}
+  body:not(.embed) .right {min-width:0}
+  body:not(.embed) .walk-head {flex-wrap:wrap}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');</script>
 </head>
@@ -74,7 +80,7 @@ html.embed .face-picker canvas{width:58px;height:58px}
 
   <div class="panel">
     <section class="left" aria-label="Code controls">
-      <div class="switch" id="modelSwitch" role="tablist" aria-label="Model choice"></div>
+      <div class="switch" id="modelSwitch" role="group" aria-label="Model choice"></div>
 
       <div class="actions">
         <button type="button" class="btn" id="randomBtn">Random code</button>
@@ -87,15 +93,15 @@ html.embed .face-picker canvas{width:58px;height:58px}
           <div class="walk">
             <div class="walk-head">
               <strong style="font-size:17px;color:var(--ink)">Walk between faces</strong>
-              <span class="small">A:</span><select id="walkA"></select>
-              <span class="small">B:</span><select id="walkB"></select>
+              <span class="small">A:</span><select id="walkA" aria-label="A, starting face"></select>
+              <span class="small">B:</span><select id="walkB" aria-label="B, ending face"></select>
             </div>
-            <input id="walkT" type="range" min="0" max="1" step="0.01" value="0">
+            <input id="walkT" aria-label="Position between faces A and B" type="range" min="0" max="1" step="0.01" value="0">
             <div class="small">z(t) = (1 − t) z_a + t z_b</div>
             <div class="small" id="walkReadout"></div>
           </div>
 
-          <div class="face-picker" id="facePicker" role="listbox" aria-label="Start from a face"></div>
+          <div class="face-picker" id="facePicker" role="group" aria-label="Start from a face"></div>
         </div>
 
         <div class="right">
@@ -244,7 +250,6 @@ const modelButtons=[];
 for(let m=0;m<models.length;m++){
   const b=document.createElement('button');
   b.type='button';
-  b.setAttribute('role','tab');
   b.textContent=models[m].name;
   b.setAttribute('aria-pressed',m===0?'true':'false');
   b.addEventListener('click',()=>{state.modelIndex=m; refreshModelUI(); scheduleDecode();});
@@ -280,7 +285,6 @@ for(let i=0;i<6;i++){
 for(let i=0;i<originals.length;i++){
   const btn=document.createElement('button');
   btn.type='button';
-  btn.setAttribute('role','option');
   btn.setAttribute('aria-label','Start from face '+(i+1));
   btn.setAttribute('aria-pressed','false');
   const cv=document.createElement('canvas');

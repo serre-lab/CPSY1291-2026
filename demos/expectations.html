@@ -68,6 +68,13 @@
  body.embed .sentences button{padding:5px 12px}
  body.embed .try,body.embed footer{white-space:nowrap}
  @media(max-width:850px){body:not(.embed) .workspace{grid-template-columns:1fr}body:not(.embed) .panel{min-height:500px}}
+
+@media (max-width: 700px) {
+  body:not(.embed) #words {overflow:auto;padding:6px}
+  body:not(.embed) .word {min-width:max-content}
+  body:not(.embed) .page {grid-template-columns:minmax(0,1fr);padding-inline:4px}
+  body:not(.embed) .workspace {min-width:0}
+}
 </style>
 </head>
 <body>

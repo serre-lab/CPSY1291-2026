@@ -28,6 +28,16 @@ canvas{display:block;width:448px;height:448px;border:1px solid #d9d4cc;backgroun
 .foot p{margin:0}
 #status{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .credit{white-space:nowrap}
+
+@media (max-width: 700px) {
+  body:not(.embed) .foot {flex-wrap:wrap}
+  body:not(.embed) .foot .credit, body:not(.embed) .bar label {white-space:normal;overflow-wrap:anywhere;min-width:0}
+  body:not(.embed) main {grid-template-columns:minmax(0,1fr)}
+  body:not(.embed) .controls, body:not(.embed) .controls label {flex-wrap:wrap;white-space:normal;min-width:0;max-width:100%}
+  body:not(.embed) .controls select, body:not(.embed) .controls input {min-width:0;max-width:100%}
+  body:not(.embed) .panel h2, body:not(.embed) .stat, body:not(.embed) .pos {height:auto;white-space:normal;min-width:0;max-width:100%}
+  body:not(.embed) canvas {max-width:100%;height:auto!important;box-sizing:border-box}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.dataset.embed='1';</script>
 <script src="occlusion_data.js"></script>

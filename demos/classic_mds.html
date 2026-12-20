@@ -52,6 +52,11 @@ html.embed .panel h2{font-size:24px}
 html.embed .toolbar label,html.embed select,html.embed button{font-size:20px}
 html.embed .status{font-size:19px}
 @media (max-width:1100px){.stage{grid-template-columns:1fr;} .svg-frame,.svg-frame svg{min-height:380px}}
+
+@media (max-width: 700px) {
+  body:not(.embed) .ctl {flex-wrap:wrap;max-width:100%;min-width:0}
+  body:not(.embed) .ctl select, body:not(.embed) .ctl input {min-width:0;max-width:100%}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');</script>
 </head>

@@ -89,6 +89,12 @@ html.embed .footer{position:fixed;right:10px;bottom:6px;width:490px;margin:0}
 @media(max-width:1200px){
   .panel{grid-template-columns:1fr}
 }
+
+@media (max-width: 700px) {
+  body:not(.embed) .face-grid {grid-template-columns:minmax(0,1fr)}
+  body:not(.embed) .control-row input {margin:0}
+  body:not(.embed) .control-row {grid-template-columns:minmax(0,1fr)}
+}
 </style>
 <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');</script>
 </head>
@@ -137,7 +143,7 @@ html.embed .footer{position:fixed;right:10px;bottom:6px;width:490px;margin:0}
         </figure>
       </div>
 
-      <div class="picker" id="facePicker" role="listbox" aria-label="Choose one of six held-out faces"></div>
+      <div class="picker" id="facePicker" role="group" aria-label="Choose one of six held-out faces"></div>
       <p class="status" id="status"></p>
     </section>
 
@@ -240,7 +246,6 @@ const picker=document.getElementById('facePicker');
 for(let i=0;i<originals.length;i++){
   const b=document.createElement('button');
   b.type='button';
-  b.setAttribute('role','option');
   b.setAttribute('aria-label','Face '+(i+1));
   b.setAttribute('aria-pressed',i===0?'true':'false');
   const cv=document.createElement('canvas');
